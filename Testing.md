@@ -1,6 +1,3 @@
-IDTxl Testing
-=============
-
 IDTxl uses the [`py.test` package](https://pytest.org/latest/contents.html) for testing.
 Go to the ([quick start](https://pytest.org/latest/getting-started.html)) website for 
 instructions on how to write and include unit tests.
