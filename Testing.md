@@ -1,8 +1,12 @@
 IDTxl Testing
 =============
 
-Unittests
----------
+IDTxl uses the [`py.test` package](https://pytest.org/latest/contents.html) for testing.
+Go to the ([quick start](https://pytest.org/latest/getting-started.html)) website for 
+instructions on how to write and include unit tests.
+
+Unit Tests
+----------
 
 This is the folder structure of the IDTxl package:
 
@@ -49,8 +53,8 @@ Some more ways to invoke unit tests with py.test (go
 ```
 
 
-Systemtests
------------
+System Tests
+------------
 The `test` folder also contains system tests in files `systemtest_*.py`, which are tests of whole algorithms or analyses.
 
 ### Bidirectionally Coupled Lorenz-Systems
