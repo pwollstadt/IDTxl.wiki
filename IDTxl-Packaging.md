@@ -67,7 +67,7 @@ location (see [here](https://pythonhosted.org/setuptools/setuptools.html#develop
 for details). This way you can keep making changes in the Package without the
 need to reinstall it after each change.
 
-It is also possible to make an editable install of a reporistory:
+It is also possible to make an editable install of a repository:
 
     $ pip install -e git+http://repo/my_project.git#egg=SomeProject
 
