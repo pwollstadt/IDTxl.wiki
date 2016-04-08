@@ -73,4 +73,3 @@ It is also possible to make an editable install of a reporistory:
 
 See [here](https://pip.pypa.io/en/stable/reference/pip_install/#vcs-support) for 
 further info.
-https://pip.pypa.io/en/stable/reference/pip_install/#vcs-support
