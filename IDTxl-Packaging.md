@@ -1,6 +1,3 @@
-IDTxl Packaging
-===============
-
 First make IDTxl importable. For that to work, we use the common 
 folder structure for Python packages:
 
