@@ -3,5 +3,5 @@ Welcome to the IDTxl wiki!
 Developer's section
 -------------------
 
-* [Testing]()
-* [Package IDTXL]()
+* [Testing](https://github.com/pwollstadt/IDTxl/wiki/Testing)
+* [Package IDTXL](https://github.com/pwollstadt/IDTxl/wiki/IDTxl-Packaging)
