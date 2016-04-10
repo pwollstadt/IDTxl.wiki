@@ -1,5 +1,7 @@
 Welcome to the IDTxl wiki!
 
+Get started by looking at the [installation and requirements](https://github.com/pwollstadt/IDTxl/wiki/Installation-and-Requirements).
+
 
 Developer's section
 -------------------
