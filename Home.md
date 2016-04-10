@@ -33,9 +33,9 @@ Basic requirements for the use of JIDT estimators:
 * scipy 0.14.1
 
 Optional requirements for GPU-accelarated estimators:
-pyopencl 2015.1
-pycuda 2015.1.3
-spyder 2.3.5.2
+* pyopencl 2015.1
+* pycuda 2015.1.3
+* spyder 2.3.5.2
 
 ## Non-Python requirements
 * java jdk 1.6+ (e.g. openjdk)
