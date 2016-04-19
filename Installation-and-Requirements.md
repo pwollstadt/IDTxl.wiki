@@ -1,4 +1,4 @@
-Download or clone the [latest version](https://github.com/pwollstadt/IDTxl) from GitHub, unpack and run 
+Download or clone the [latest version](https://github.com/pwollstadt/IDTxl) from GitHub, unpack and run (from the folder containing IDTxl's setup.py file) 
 
 ```shell
 pip3 install setup.py
@@ -16,7 +16,7 @@ for 'editable' mode.
 IDTxl has been tested on the following Linux releases:
 * 14.04 (java)
 * 15.10 (java, opencl)
-* 15.04 (cuda - hacks necessary to compile our pycuda code: set change $CUDA_HOME, change allowed gcc version for CUDA in cuda's setup files)
+* 15.04 (cuda - hacks necessary to compile our pycuda code: you will have to change $CUDA_HOME, and change the allowed gcc version for CUDA in cuda's setup files)
 
 ### Requirements
 Basic requirements for the use of JIDT estimators:
