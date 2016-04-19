@@ -36,4 +36,5 @@ Non-Python requirements
 * java jdk 1.6+ (e.g. openjdk)
 
 ### Pitfalls
-Don't use Anaconda as it doesn't provide jpype1 
+* Don't use Anaconda as it doesn't provide jpype1
+* Don't confuse jpype1 (which you'll need for IDTxl) with either jpype, or jpype1-py3 
