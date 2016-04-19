@@ -26,6 +26,7 @@ Basic requirements for the use of JIDT estimators:
 * mpi4py 1.3.1
 * numpy 1.8.2
 * scipy 0.14.1
+Note: Newer versions of these packages will most likely work, they just haven't been tested yet. 
 
 Optional requirements for GPU-accelarated estimators:
 * pyopencl 2015.1
