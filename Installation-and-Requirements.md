@@ -21,7 +21,7 @@ IDTxl has been tested on the following Linux releases:
 ### Requirements
 Basic requirements for the use of JIDT estimators:
 * python 3.4.3+
-* JPype1 0.6.1 (requires `g++` and `python-dev`, see [here](http://jpype.readthedocs.org/en/latest/install.html))
+* JPype1 0.6.1 (requires Java, `g++`, and `python-dev`, see [here](http://jpype.readthedocs.org/en/latest/install.html))
 * cffi 1.1.22
 * h5py 2.5.0 (requires [libhdf5-dev](http://packages.ubuntu.com/trusty/libhdf5-dev))
 * mpi4py 1.3.1
