@@ -32,7 +32,6 @@ Note: Newer versions of these packages will most likely work, they just haven't 
 Optional requirements for GPU-accelarated estimators:
 * pyopencl 2015.1
 * pycuda 2015.1.3
-* spyder 2.3.5.2
 
 Non-Python requirements
 * java jdk 1.6+ (e.g. openjdk)
