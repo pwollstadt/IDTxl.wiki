@@ -23,7 +23,7 @@ Basic requirements for the use of JIDT estimators:
 * python 3.4.3+
 * JPype1 0.6.1
 * cffi 1.1.22
-* h5py 2.5.0
+* h5py 2.5.0 (requires [libhdf5-dev](http://packages.ubuntu.com/trusty/libhdf5-dev))
 * mpi4py 1.3.1
 * numpy 1.8.2
 * scipy 0.14.1
