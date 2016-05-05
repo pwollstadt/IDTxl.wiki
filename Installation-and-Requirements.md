@@ -36,6 +36,7 @@ Optional requirements for GPU-accelarated estimators:
 
 Non-Python requirements
 * java jdk 1.6+ (e.g. openjdk)
+* libffi-dev
 
 ### Pitfalls
 * Don't use Anaconda as it doesn't provide jpype1
