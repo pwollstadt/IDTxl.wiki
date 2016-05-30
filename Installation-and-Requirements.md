@@ -12,6 +12,12 @@ pip3 install -e setup.py
 
 for 'editable' mode.
 
+(If for some reason this does not work, go to one directory level above and run:
+```shell
+pip3 install -e IDTxl
+```
+or whatever you called the directory you cloned the code to.
+
 ### OS
 IDTxl has been tested on the following Linux releases:
 * 14.04 (java)
