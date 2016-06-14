@@ -10,6 +10,8 @@ Estimators can be of one of two types:
  - parallel estimator: estimate quantity for several data sets in parallel
  - serial estimator: estimate quantity for one data set
 
+If you add a new estimator, add the estimator name to the dictionary in the `is_parallel` function at the top of the estimator module `estimators_XYZ.py`. Otherwise, IDTxl will not recognize the estimator as parallel and will execute it serially per default.
+
 **Parallel estimators** should defined as
 ```
 def my_estimator(self, **variables, n_chunks=1, opts=None):
