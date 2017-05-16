@@ -1,4 +1,4 @@
-Ubuntu 14.04 comes with a broken pyvenv (see [here] (https://askubuntu.com/questions/488529/pyvenv-3-4-error-returned-non-zero-exit-status-1)). pip has to be installed manually inside the virtual environment:
+Ubuntu 14.04 comes with a broken pyvenv (see [here](https://askubuntu.com/questions/488529/pyvenv-3-4-error-returned-non-zero-exit-status-1)). pip has to be installed manually inside the virtual environment:
 
     pyvenv-3.4 --without-pip myvenv # make a virtual environment without ubuntu's broken pip
     
