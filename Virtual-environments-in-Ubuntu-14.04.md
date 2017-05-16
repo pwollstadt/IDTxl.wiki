@@ -18,4 +18,3 @@ Ubuntu 14.04 comes with a broken pyvenv (see [here] (https://askubuntu.com/quest
     
     # to deactivate it, use:
     deactivate
-    `
