@@ -55,7 +55,7 @@ If [pytest-cov](https://pypi.python.org/pypi/pytest-cov) is installed a report o
     py.test --cov idtxl
 ```
 
-inside the test folder. (`py.test --cov-report html --cov idtxl --verbose` creates html output in a subfolder `htmlcov`.)
+inside the test folder. (Running `py.test --cov-report html --cov idtxl` creates html output in a subfolder `htmlcov`.)
 
 System Tests
 ------------
