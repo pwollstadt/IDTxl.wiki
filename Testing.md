@@ -49,7 +49,7 @@ Some more ways to invoke unit tests with py.test (go
     $ py.test test_mod.py   # run tests in given module
 ```
 
-If pytest-cov is installed a report on code coverage can be created by calling 
+If [pytest-cov](https://pypi.python.org/pypi/pytest-cov) is installed a report on code coverage can be created by calling 
 
 ```bash
     py.test --cov idtxl
