@@ -1,4 +1,4 @@
-IDTxl uses the [`py.test` package](https://pytest.org/latest/contents.html) for testing.
+IDTxl uses the [`py.test`](https://pytest.org/latest/contents.html) package for testing.
 Go to their [quick start](https://pytest.org/latest/getting-started.html) website for 
 instructions on how to write and include unit tests.
 
@@ -49,7 +49,7 @@ Some more ways to invoke unit tests with py.test (go
     $ py.test test_mod.py   # run tests in given module
 ```
 
-If [pytest-cov](https://pypi.python.org/pypi/pytest-cov) is installed a report on code coverage can be created by calling 
+If [`pytest-cov`](https://pypi.python.org/pypi/pytest-cov) is installed a report on code coverage can be created by calling 
 
 ```bash
     py.test --cov idtxl
