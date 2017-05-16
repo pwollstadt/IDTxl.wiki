@@ -49,6 +49,13 @@ Some more ways to invoke unit tests with py.test (go
     $ py.test test_mod.py   # run tests in given module
 ```
 
+If pytest-cov is installed a report on code coverage can be created by calling 
+
+```bash
+    py.test --cov idtxl
+```
+
+inside the test folder. (`py.test --cov-report html --cov idtxl --verbose` creates html output in a subfolder `htmlcov`.)
 
 System Tests
 ------------
