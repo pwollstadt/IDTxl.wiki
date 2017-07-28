@@ -56,25 +56,25 @@ In order to run a meaningful analysis on your dataset, make sure you understand 
 
 ## Theoretical background
 
-Start with a [short theoretical introduction](theoretical_intro.md) before continuing to the tutorial below.
+Start with a [short theoretical introduction](Theoretical-Introduction) before continuing to the tutorial below.
 
 If you are looking for a full and detailed picture of the theoretical background, refer to the [Literature](#literature).
 
 ## Tutorials
 
-* [Multivariate Transfer Entropy](tutorial_multivariate_te.md)
+* [Multivariate Transfer Entropy](Multivariate-Transfer-Entropy-estimation)
     1) Generate test data
-        * [The Data Object](tutorial_data_object.md)
+        * [The Data Object](The-Data-Object)
     2) Define analysis options
-        * [CMI Estimators in IDTxl](tutorial_CMI_estimators.md)
-        * [Statistical Significance Tests](tutorial_statistical_significance.md)
+        * [CMI Estimators in IDTxl](CMI-Estimators)
+        * [Statistical Significance Tests](Statistical Significance)
         * [Conditioning on specific variables](tutorial_conditioning.md)
         * [Source and Target Lags](tutorial_lags.md)
-        * [Single Target _mTE_ analysis](tutorial_analysis_single_target.md)
-        * [Network _mTE_ analysis](tutorial_analysis_network.md)
-        * [Results Dictionary](tutorial_results_dictionary.md)
+        * [Single Target _mTE_ analysis](Single-Target-mTE-analysis)
+        * [Network _mTE_ analysis](Network-mTE-analysis)
+        * [Results Dictionary](Results-Dictionary)
         * 
-* [Generate Synthetic Test Data](tutorial_synthetic_data.md)
+* [Generate Synthetic Test Data](Synthetic-Data)
 
 ## Documentation
 
