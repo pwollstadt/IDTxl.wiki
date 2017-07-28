@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the IDTxl wiki!
 
 ## Installation
@@ -77,7 +75,6 @@ If you are looking for a full and detailed picture of the theoretical background
         * [Results Dictionary](tutorial_results_dictionary.md)
         * 
 * [Generate Synthetic Test Data](tutorial_synthetic_data.md)
-    *
 
 ## Documentation
 
