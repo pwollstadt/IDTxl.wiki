@@ -18,32 +18,51 @@ pip3 install -e IDTxl
 ```
 or whatever you called the directory you cloned the code to.
 
-### OS
-IDTxl has been tested on the following Linux releases:
-* 14.04 (java)
-* 15.10 (java, opencl)
-* 15.04 (cuda - hacks necessary to compile our pycuda code: you will have to change $CUDA_HOME, and change the allowed gcc version for CUDA in cuda's setup files)
+## Requirements
 
-### Requirements
-Basic requirements for the use of JIDT estimators:
 * python 3.4.3+
-* numpy 1.8.2
-* scipy 0.14.1
-* JPype1 0.6.1 (requires Java, `g++`, and `python-dev`, see [here](http://jpype.readthedocs.org/en/latest/install.html))
-* cffi 1.1.22
-* h5py 2.5.0 (requires [libhdf5-dev](http://packages.ubuntu.com/trusty/libhdf5-dev))
-* mpi4py 1.3.1
+* numpy
+* scipy
+* cffi
+* h5py (requires [libhdf5-dev](http://packages.ubuntu.com/trusty/libhdf5-dev))
+* networkx
+* seaborne
 
-Note: Newer versions of these packages will most likely work, they just haven't been tested yet. 
+IDTxl provides both CPU- and GPU-accelerated estimators, you have to install the requirements for at least one of the two setups. If you plan on using the GPU estimators, install:
 
-Optional requirements for GPU-accelarated estimators:
-* pyopencl 2015.1
-* pycuda 2015.1.3
+* pyopencl 2015.1 (see [installation guide](https://wiki.tiker.net/PyOpenCL/Installation/Linux))
 
-Non-Python requirements
+If you plan on using the CPU estimators, install:
+
+* [JPype1 0.6.2](https://pypi.python.org/pypi/JPype1) (requires `g++`, and `python-dev`)
 * java jdk 1.6+ (e.g. openjdk)
 * libffi-dev
 
-### Pitfalls
-* Don't use Anaconda as it doesn't provide jpype1
-* Don't confuse jpype1 (which you'll need for IDTxl) with either jpype, or jpype1-py3 
+
+**Note:** Newer versions of JPype1 will most likely work, they just haven't been tested yet. Don't use Anaconda as it doesn't provide jpype1.
+Don't confuse jpype1 (which you'll need for IDTxl) with either jpype, or jpype1-py3.
+
+## Step-by-step installation of Python packages on Ubuntu
+IDTxl has been tested on the following Ubuntu releases:
+* 14.04 (java)
+* 15.10 (java, opencl)
+* 15.04
+* 16.04 (in progress)
+
+Installing the required python packages can be done via Ubuntu's package management program apt-get. It should be as easy as running:
+
+```bash
+sudo apt-get install python3-numpy python3-scipy python3-cffi python3-h5py python3-networkx python3-seaborne
+
+#GPU
+sudo apt-get install python3-pyopencl
+
+#CPU
+sudo apt-get install g++
+sudo apt-get install python3-dev
+sudo apt-get install python3-jpype1 #if it fails, try sudo pip3 install jpype1
+```
+
+## Windows users
+
+good luck! :)
