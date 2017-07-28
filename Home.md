@@ -16,7 +16,7 @@ python -m pip install idtxl(???)
 ```
 --->
 
-For more details read the [Installation and Requirements](installation_and_requirements.md) page.
+For more details read the [Installation and Requirements](Installation-and-Requirements) page.
 
 ## Your first Information Network Inference with IDTxl
 
