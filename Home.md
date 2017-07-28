@@ -85,11 +85,6 @@ Refer to the [Documentation](http://pwollstadt.github.io/IDTxl/) for class struc
 
 ## Literature
 
-* The minimum lag for the target is always set to 1 sample to ensure self-prediction optimality ([Wibral, 2013, PLOS 8(2)](https://www.ncbi.nlm.nih.gov/pubmed/23468850))
-
-* Additionally, the dictionary contains an entry `'fdr'`, which contains the results dictionary after [FDR-correction]() over targets ([Benjamini, 1995, J Royal Stat  Soc B, 57(1)](http://www.math.tau.ac.il/~ybenja/MyPapers/benjamini_hochberg1995.pdf))
-
-* By setting `'add_conditionals'` to 'faes', the algorithm adds the current value of all sources to **Z** to correct for instantaneous mixing in the sources ([Faes, 2013, Entropy 15(1)](http://www.mdpi.com/1099-4300/15/1/198))
 
 
 Developer's section
