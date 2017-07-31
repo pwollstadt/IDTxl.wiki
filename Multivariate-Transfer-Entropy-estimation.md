@@ -12,9 +12,9 @@ from idtxl.data import Data
 IDTxl uses its own class to handle data. Read the dedicated tutorial on [The Data Object](The-Data-Class)
 
 
-## Set up dictionary with analysis options
+## Set up analysis options dictionary
 
-The following sections will guide you through the set up of a dictionary with the analysis options.
+The following sections will guide you through the set up of the analysis options dictionary.
 
 ### Set CMI estimator
 For _mTE_ estimation the only required option is the name of the conditional mutual information (CMI) estimator. To learn how to set a specific estimator and for a list of the available estimators, read the dedicated tutorial on [Estimators](CMI-Estimators).
