@@ -1,6 +1,6 @@
-The `MultivariateTE` class requires the setting of the maximum source lag and the minimum source lag.
-
 ### Source Lag
+
+The maximum source lag and the minimum source lag are required parameters.
 
 ```python
 network_analysis = MultivariateTE(
@@ -11,7 +11,7 @@ network_analysis = MultivariateTE(
 
 ### Target Lag
 
-By default, the maximum target lag is set to be equal to the maximum source lag, unless a different value is provided:
+The minimum target lag is always `1` and can not be changed. However, it is possible to specify the maximum target lag (if not specified, it will be set to be equal to the maximum source lag).
 
 ```python
 network_analysis = MultivariateTE(
