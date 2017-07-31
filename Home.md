@@ -69,7 +69,7 @@ If you are looking for a full and detailed picture of the theoretical background
         * [Network _mTE_ analysis](Network-mTE-analysis)
         * [Results Dictionary](Results-Dictionary)
         * 
-* [Generate Synthetic Test Data](Synthetic-Data)
+* [Generate Synthetic Test Data](Synthetic-Test-Data)
 
 ## Documentation
 
