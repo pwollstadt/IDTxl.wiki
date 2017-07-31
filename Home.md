@@ -74,7 +74,7 @@ If you are looking for a full and detailed picture of the theoretical background
 
 ## Documentation
 
-Refer to the [Documentation](http://pwollstadt.github.io/IDTxl/) for class structure, methods and parameters
+Refer to the [Documentation](http://pwollstadt.github.io/IDTxl/) for class structure, methods and parameters.
 
 
 
