@@ -26,7 +26,7 @@ Out[1]:
  'tau_target': 1}  # tau used for defining the target candidate set
 ```
 
-For multiple targets analysis, the `analyse_network` returns a results dictionary containing one entry for each analysed target. Each entry contains a results dictionary for a single target, which looks like the dictionary above.
+For multiple targets analysis, the `analyse_network` method returns a results dictionary containing one entry for each analysed target. Each entry contains a results dictionary for a single target, which looks like the dictionary above.
 
 ```python
 In [1]: res = network_analysis.analyse_network(data=dat)
