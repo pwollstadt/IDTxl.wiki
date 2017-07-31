@@ -1,6 +1,6 @@
 IDTxl uses its own class to handle data.
 
-### Import Data Class from IDTxl
+### Import Data Class
 
 ```python
 from idtxl.data import Data
