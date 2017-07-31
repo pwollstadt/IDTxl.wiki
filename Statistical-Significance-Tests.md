@@ -1,4 +1,4 @@
-The `stats` module provides the implementation of several statistical significance tests. This tutorial shows how to specify the optional arguments for the five statistical significance used in the _mTE_ analysis. For a complete account of the statistical tests, refer to the [Documentation](https://pwollstadt.github.io/IDTxl/index.html)
+The `stats` module provides the implementation of several statistical significance tests. This tutorial shows how to specify the optional parameters for the five statistical significance used in the _mTE_ analysis. For a complete account of the statistical tests and their parameters, refer to the [Documentation](https://pwollstadt.github.io/IDTxl/index.html).
 
 ## Maximum test
 
