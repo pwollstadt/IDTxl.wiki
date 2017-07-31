@@ -71,7 +71,7 @@ If you are looking for a full and detailed picture of the theoretical background
         * [Network _mTE_ analysis](Network-mTE-analysis)
         * [Results Dictionary](Results-Dictionary)
     5) Plot inferred network
-        * 
+        * networkx interface
 * [Generate Synthetic Test Data](Synthetic-Test-Data)
 
 ## Documentation
