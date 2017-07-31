@@ -43,7 +43,7 @@ network_analysis = MultivariateTE(
 # 4) Run analysis on whole network
 res = network_analysis.analyse_network(dat)
 
-# Plot inferred network
+# 5) Plot inferred network
 
 ```
 
@@ -70,6 +70,8 @@ If you are looking for a full and detailed picture of the theoretical background
         * [Single Target _mTE_ analysis](Single-Target-mTE-analysis)
         * [Network _mTE_ analysis](Network-mTE-analysis)
         * [Results Dictionary](Results-Dictionary)
+    5) Plot inferred network
+        * 
 * [Generate Synthetic Test Data](Synthetic-Test-Data)
 
 ## Documentation
