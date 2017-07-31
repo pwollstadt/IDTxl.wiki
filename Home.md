@@ -34,13 +34,13 @@ dat.generate_mute_data(n_samples=1000, n_replications=10)
 # 2) Define analysis options
 analysis_opts = {'cmi_estimator': 'JidtKraskovCMI'}
 
-# Set up analysis and define lags
+# 3) Initialise analysis object and define lags
 network_analysis = MultivariateTE(
         max_lag_sources=5,
         min_lag_sources=1,
         options=analysis_opts)
 
-# Run analysis on whole network
+# 4) Run analysis on whole network
 res = network_analysis.analyse_network(dat)
 
 # Plot inferred network
@@ -64,7 +64,9 @@ If you are looking for a full and detailed picture of the theoretical background
         * [CMI Estimators in IDTxl](Estimators)
         * [Statistical Significance Tests](Statistical-Significance-Tests)
         * [Conditioning on specific variables](Conditioning-on-specific-variables)
+    3) Initialise analysis object and define lags
         * [Source and Target Lags](Source-and-Target-Lags)
+    4) Run -mTE_ analysis
         * [Single Target _mTE_ analysis](Single-Target-mTE-analysis)
         * [Network _mTE_ analysis](Network-mTE-analysis)
         * [Results Dictionary](Results-Dictionary)
