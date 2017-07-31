@@ -33,13 +33,13 @@ Once the options dictionary is defined, create an analysis object for _mTE_ esti
 
 ### Set source and target lags
 
-The `MultivariateTE` class requires the setting of the maximum source lag _j_, minimum source lag _k_, in addition to the analysis options defined before. To learn how to set the lags, read the dedicated [Source and Target Lags](Source and Target Lags) tutorial.
+The `MultivariateTE` class requires the setting of the maximum source lag _j_, minimum source lag _k_, in addition to the analysis options defined before. To learn how to set the lags, read the dedicated [Source and Target Lags](Source-and-Target-Lags) tutorial.
 
 ## Run analysis
 
-It is both possible to run a [Single Target _mTE_ analysis](Single Target _mTE_ analysis) or a [Network _mTE_ analysis](Network _mTE_ analysis). Read the tutorials to learn how to set the source and target nodes.
+It is both possible to run a [Single Target _mTE_ analysis](Single-Target-mTE-analysis) or a [Network _mTE_ analysis](Network-mTE-analysis). Read the tutorials to learn how to set the source and target nodes.
 
 ## Results
 
-`MultivariateTE` returns a dictionary with results for the _mTE_ estimation. In general, there is a results dictionary for each target. If multiple targets were analysed by calling `analyse_network()`, the output is a dictionary of dictionaries with one entry per analysed target. Read the [Results Dictionary](Results Dictionary) tutorial for examples and an explanation of the dictionary entries.
+`MultivariateTE` returns a dictionary with results for the _mTE_ estimation. In general, there is a results dictionary for each target. If multiple targets were analysed by calling `analyse_network()`, the output is a dictionary of dictionaries with one entry per analysed target. Read the [Results Dictionary](Results-Dictionary) tutorial for examples and an explanation of the dictionary entries.
 
