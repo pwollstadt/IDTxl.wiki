@@ -58,7 +58,7 @@ If you are looking for a full and detailed picture of the theoretical background
 ## Tutorials
 
 * [Multivariate Transfer Entropy](Multivariate-Transfer-Entropy-estimation)
-    1) Generate test data
+    1) Import data
         * [The Data Class](The-Data-Class)
     2) Define analysis options
         * [CMI Estimators in IDTxl](Estimators)
