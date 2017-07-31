@@ -1,4 +1,4 @@
-## Import Multivariate TE class from IDTxl
+## Import Multivariate TE class
 
 ```python
 from idtxl.multivariate_te import MultivariateTE
