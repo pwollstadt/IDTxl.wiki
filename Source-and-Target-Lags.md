@@ -11,7 +11,7 @@ network_analysis = MultivariateTE(
 
 ### Target Lag
 
-As discussed in the [Theoretical Introduction](Theoretical-Introduction), the minimum target lag is always set to 1 sample to ensure self-prediction optimality ([Wibral, 2013, PLOS 8(2)](https://www.ncbi.nlm.nih.gov/pubmed/23468850)). However, it is possible to specify the maximum target lag (if not specified, it will be set to be equal to the maximum source lag).
+As discussed in the [Theoretical Introduction](Theoretical-Introduction), the minimum target lag is always set to 1 sample, to ensure self-prediction optimality ([Wibral, 2013, PLOS 8(2)](https://www.ncbi.nlm.nih.gov/pubmed/23468850)). However, it is possible to specify the maximum target lag (if not specified, it will be set to be equal to the maximum source lag).
 
 ```python
 network_analysis = MultivariateTE(
