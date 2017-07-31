@@ -2,8 +2,8 @@ The choice of the estimator is of primary importance and the estimator must be s
 
 As of July 2017, the following estimators are available:
 JIDT Estimators:
-    * JidtDiscrete
-        * JidtDiscreteAIS
+* JidtDiscrete
+* * JidtDiscreteAIS
                 JidtDiscreteCMI
                 JidtDiscreteMI
                 JidtDiscreteTE
