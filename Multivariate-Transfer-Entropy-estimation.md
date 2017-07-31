@@ -9,7 +9,7 @@ from idtxl.multivariate_te import MultivariateTE
 ```python
 from idtxl.data import Data
 ```
-IDTxl uses its own class to handle data. Read the dedicated tutorial on [The Data Object](tutorial_data_object.md)
+IDTxl uses its own class to handle data. Read the dedicated tutorial on [The Data Object](The-Data-Class)
 
 
 ## Set up dictionary with analysis options
