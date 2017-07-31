@@ -2,7 +2,7 @@ The choice of the estimator is of primary importance and the estimator must be s
 
 ### Example
 
-Use JIDT KSG estimator for Conditional Mutual Information (JidtKraskovCMI):
+Use JIDT KSG estimator for Conditional Mutual Information:
 
 ```python
 analysis_opts = {'cmi_calc_name': 'JidtKraskovCMI'}
