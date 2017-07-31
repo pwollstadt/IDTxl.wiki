@@ -7,8 +7,7 @@ res = network_analysis.analyse_single_target(data=dat,
 
 ## Specify potential sources
 
-The optional argument `sources` can be passed to the `analyse_single_target` method in order to restrict the list of potential sources taken into account in the estimation of the _mTE_.
-
+The optional argument `sources` can be passed to the `analyse_single_target` method in order to restrict the list of potential sources.
 ```python
 res = network_analysis.analyse_single_target(data=dat,
                                              target=0,
