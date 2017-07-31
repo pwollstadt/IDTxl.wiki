@@ -7,7 +7,8 @@ res = network_analysis.analyse_single_target(data=dat,
 
 ## Restricting the set of potential sources
 
-The optional argument `sources` can be passed to the `analyse_single_target` method in order to restrict the list of potential sources.
+The optional argument `sources` can be passed to the `analyse_single_target` method in order to restrict the analysis to a specific list of potential sources.
+
 ```python
 res = network_analysis.analyse_single_target(data=dat,
                                              target=0,
