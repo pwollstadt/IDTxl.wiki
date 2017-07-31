@@ -53,7 +53,7 @@ In order to run a meaningful analysis on your dataset, make sure you understand 
 
 Start with a [short theoretical introduction](Theoretical-Introduction) before continuing to the tutorial below.
 
-If you are looking for a full and detailed picture of the theoretical background, refer to the [Literature](#literature).
+If you are looking for a full and detailed picture of the theoretical background, refer to the [Literature](https://github.com/pwollstadt/IDTxl#references).
 
 ## Tutorials
 
@@ -76,7 +76,6 @@ If you are looking for a full and detailed picture of the theoretical background
 
 Refer to the [Documentation](http://pwollstadt.github.io/IDTxl/) for class structure, methods and parameters
 
-## Literature
 
 
 
