@@ -74,6 +74,9 @@ If you are looking for a full and detailed picture of the theoretical background
         * networkx interface
 
 * [Generate Synthetic Test Data](Synthetic-Test-Data)
+    * Coupled Autoregressive processes
+    * MuTE network
+    * Coupled Logistic maps
 
 ## Documentation
 
