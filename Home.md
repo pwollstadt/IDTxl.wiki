@@ -59,7 +59,7 @@ If you are looking for a full and detailed picture of the theoretical background
 
 * [Multivariate Transfer Entropy](Multivariate-Transfer-Entropy-estimation)
     1) Generate test data
-        * [The Data Object](The-Data-Object)
+        * [The Data Class](The-Data-Class)
     2) Define analysis options
         * [CMI Estimators in IDTxl](CMI-Estimators)
         * [Statistical Significance Tests](Statistical Significance)
