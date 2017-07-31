@@ -61,7 +61,7 @@ If you are looking for a full and detailed picture of the theoretical background
     1) Generate test data
         * [The Data Class](The-Data-Class)
     2) Define analysis options
-        * [CMI Estimators in IDTxl](CMI-Estimators)
+        * [CMI Estimators in IDTxl](Estimators)
         * [Statistical Significance Tests](Statistical Significance)
         * [Conditioning on specific variables](tutorial_conditioning.md)
         * [Source and Target Lags](tutorial_lags.md)
