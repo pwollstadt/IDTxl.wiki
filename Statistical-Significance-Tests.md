@@ -25,7 +25,8 @@ analysis_opts = {
 ```python
 analysis_opts = {
         'n_perm_omnibus': 500,
-        'alpha_omnibus': 0.05
+        'alpha_omnibus': 0.05,
+        'perm_range': 'max'
         }
 ```
 
@@ -35,5 +36,15 @@ analysis_opts = {
 analysis_opts = {
         'n_perm_max_seq': 500,
         'alpha_max_seq': 0.05
+        }
+```
+
+## FDR correction
+
+```python
+analysis_opts = {
+        'fdr_correction': True,
+        'alpha_fdr': 0.05,
+        'correct_by_target': True
         }
 ```
