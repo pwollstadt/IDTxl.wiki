@@ -1,26 +1,23 @@
-To analyse the full network, use the `analyse_network`and provide the data argument.
+To analyse the full network, use the `analyse_network` method and provide the data argument.
 
 ```python
 res = network_analysis.analyse_network(data=dat)
 ```
 
-This will loop over all processes in the network and analyse each of them as a target.
+The algorithm will loop over all processes in the network and first analyse each of them separately as a target. The results will finally be combined in the [Results Dictionary](Results-Dictionary). By default, an FDR correction will be performed when combining the results from different targets (to skip the FDR correction, refer to the tutorial on [Statistical Significance Tests](Statistical-Significance-Tests)).
 
 ## Restricting the target set
 
-It is also possible to use `analyse_network()` to analyse a subset of targets by calling
+The optional argument `targets` can be passed to the `analyse_network` method in order to restrict the analysis to a specific list of target processes.
 
 ```python
 res = network_analysis.analyse_network(data=dat,
-                                       targets=[0, 2, 3],
-                                       sources='all')
+                                       targets=[0, 2, 3])
 ```
-
-This call will analyse the _mTE_ into processes 0, 2, and 3, each time considering all remaining processes as potential sources.
 
 ## Restricting the potential sources set
 
-Specific sources can be specified for a list of targets by calling
+The optional argument `sources` can be passed to the `analyse_network` method in order to restrict the analysis to a specific list of potential sources.
 
 ```python
 res = network_analysis.analyse_network(data=dat,
@@ -28,12 +25,10 @@ res = network_analysis.analyse_network(data=dat,
                                        sources=[1, 4])
 ```
 
-to analyse _mTE_ from processes 1 and 4 into 0, 2, and 3, or by calling
+If the list of potential sources is different for every target, the argument `sources` must be a list of lists (one list per target).
 
 ```python
 res = network_analysis.analyse_network(data=dat,
                                        targets=[0, 2, 3],
                                        sources=[[1, 2, 3], [1], [0, 1, 2, 4]])
 ```
-
-to specify individual sources for each target.
