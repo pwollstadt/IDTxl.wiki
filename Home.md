@@ -61,7 +61,7 @@ If you are looking for a full and detailed picture of the theoretical background
     1) Import data
         * [The Data Class](The-Data-Class)
     2) Define analysis options
-        * [CMI Estimators in IDTxl](Estimators)
+        * [CMI Estimators](Estimators)
         * [Statistical Significance Tests](Statistical-Significance-Tests)
         * [Conditioning on specific variables](Conditioning-on-specific-variables)
     3) Initialise analysis object and define lags
