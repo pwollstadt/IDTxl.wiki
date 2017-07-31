@@ -36,4 +36,4 @@ mydata = np.arange(1000)
 dat = Data(mydata, dim_order='s')
 ```
 
-IDTxl also provides the functionality to [generate synthetic data](Synthetic-Test-Data).
+IDTxl also provides the functionality to [generate synthetic test data](Synthetic-Test-Data).
