@@ -21,25 +21,25 @@ For _mTE_ estimation the only required option is the name of the conditional mut
 
 ### Set parameters for statistical tests
 
-The parameters for the statistical significance tests are set to default values, unless specified by the user. Read the dedicated [Statistical Significance Tests](tutorial_statistical_significance.md) tutorial.
+The parameters for the statistical significance tests are set to default values, unless specified by the user. Read the dedicated [Statistical Significance Tests](Statistical-Significance-Tests) tutorial.
 
 ### Conditioning on specific variables
 
-Read the dedicated [Conditioning on specific variables](tutorial_conditioning.md) tutorial.
+Read the dedicated [Conditioning on specific variables](Conditioning-on-specific-variables) tutorial.
 
-## Set up analysis object
+## Initialise analysis object
 
 Once the options dictionary is defined, create an analysis object for _mTE_ estimation. 
 
 ### Set source and target lags
 
-The class requires the setting of the maximum source lag _j_, minimum source lag _k_, in addition to the analysis options defined before. To learn how to set the lags, read the dedicated [Source and Target Lags](tutorial_lags.md) tutorial.
+The `MultivariateTE` class requires the setting of the maximum source lag _j_, minimum source lag _k_, in addition to the analysis options defined before. To learn how to set the lags, read the dedicated [Source and Target Lags](Source and Target Lags) tutorial.
 
 ## Run analysis
 
-It is both possible to run a [Single Target _mTE_ analysis](tutorial_analysis_single_target.md) or a [Network _mTE_ analysis](tutorial_analysis_network.md). Read the tutorials to learn how to set the source and target nodes.
+It is both possible to run a [Single Target _mTE_ analysis](Single Target _mTE_ analysis) or a [Network _mTE_ analysis](Network _mTE_ analysis). Read the tutorials to learn how to set the source and target nodes.
 
 ## Results
 
-`Multivariate_te` returns a dictionary with results for the _mTE_ estimation. In general, there is a results dictionary for each target. If multiple targets were analysed by calling `analyse_network()`, the output is a dictionary of dictionaries with one entry per analysed target. Read the [Results Dictionary](tutorial_results_dictionary.md) tutorial for examples and an explanation of the dictionalry entries.
+`MultivariateTE` returns a dictionary with results for the _mTE_ estimation. In general, there is a results dictionary for each target. If multiple targets were analysed by calling `analyse_network()`, the output is a dictionary of dictionaries with one entry per analysed target. Read the [Results Dictionary](Results Dictionary) tutorial for examples and an explanation of the dictionary entries.
 
