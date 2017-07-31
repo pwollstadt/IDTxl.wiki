@@ -37,8 +37,6 @@ help(idtxl.estimators_jidt)
 
 ## OpenCL Estimators
 
-As of July 2017, the following estimators are available:
-
 * OpenCLKraskov
     * OpenCLKraskovCMI
     * OpenCLKraskovMI
