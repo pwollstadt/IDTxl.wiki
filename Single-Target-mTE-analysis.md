@@ -12,5 +12,5 @@ The optional argument `sources` can be additionally passed to the `analyse_singl
 ```python
 res = network_analysis.analyse_single_target(data=dat,
                                              target=0,
-                                             sources=[1, 2, 3])
+                                             sources=[1, 3])
 ```
