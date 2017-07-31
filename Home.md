@@ -43,11 +43,6 @@ network_analysis = MultivariateTE(
 # Run analysis on whole network
 res = network_analysis.analyse_network(dat)
 
-# Set up analysis and define lags
-#network_analysis = MultivariateTE()
-# Run analysis on whole network
-#res = network_analysis.analyse_network(dat, analysis_opts)
-
 # Plot inferred network
 
 ```
