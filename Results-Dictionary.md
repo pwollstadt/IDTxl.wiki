@@ -1,4 +1,4 @@
-For a single target, the results dictionary looks like this
+For a single target analysis, the `analyse_single_target` method returns a results dictionary which looks like this:
 
 ```python
 In [1]: res
@@ -26,7 +26,7 @@ Out[1]:
  'tau_target': 1}  # tau used for defining the target candidate set
 ```
 
-If `analyse_network()` was used for analysis, the results dictionary contains one entry for each analysed target, where the result for each target looks like the dictionary above:
+For multiple targets analysis, the `analyse_network` returns a results dictionary containing one entry for each analysed target. Each entry contains a results dictionary for a single target, which looks like the dictionary above.
 
 ```python
 In [1]: res = network_analysis.analyse_network(data=dat)
