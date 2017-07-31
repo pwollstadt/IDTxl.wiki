@@ -62,13 +62,12 @@ If you are looking for a full and detailed picture of the theoretical background
         * [The Data Class](The-Data-Class)
     2) Define analysis options
         * [CMI Estimators in IDTxl](Estimators)
-        * [Statistical Significance Tests](Statistical Significance)
-        * [Conditioning on specific variables](tutorial_conditioning.md)
-        * [Source and Target Lags](tutorial_lags.md)
+        * [Statistical Significance Tests](Statistical-Significance-Tests)
+        * [Conditioning on specific variables](Conditioning-on-specific-variables)
+        * [Source and Target Lags](Source-and-Target-Lags)
         * [Single Target _mTE_ analysis](Single-Target-mTE-analysis)
         * [Network _mTE_ analysis](Network-mTE-analysis)
         * [Results Dictionary](Results-Dictionary)
-        * 
 * [Generate Synthetic Test Data](Synthetic-Test-Data)
 
 ## Documentation
