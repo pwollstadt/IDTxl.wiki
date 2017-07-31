@@ -1,4 +1,4 @@
-In order to restrict the _mTE_ analysis to a specific target process in the system (e.g. process `0`), run the `analyse_single_target` method and pass the `target=0` argument. This will include all the other processes (excluding process `0`) as potential sources.
+In order to restrict the _mTE_ analysis to a specific target process in the system (e.g. process `0`), run the `analyse_single_target` method and pass the `target=0` argument. By default, all the other processes (excluding process `0`) will be considered as potential sources.
 
 ```python
 res = network_analysis.analyse_single_target(data=dat,
