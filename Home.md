@@ -72,6 +72,7 @@ If you are looking for a full and detailed picture of the theoretical background
         * [Results Dictionary](Results-Dictionary)
     5) Plot inferred network
         * networkx interface
+
 * [Generate Synthetic Test Data](Synthetic-Test-Data)
 
 ## Documentation
