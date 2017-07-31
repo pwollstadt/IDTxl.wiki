@@ -6,7 +6,7 @@ analysis_opts = {
         }
 ```
 
-By setting `'add_conditionals'` to 'faes', the algorithm adds the current value of all sources to **Z** to correct for instantaneous mixing in the sources ([Faes, 2013, Entropy 15(1)](http://www.mdpi.com/1099-4300/15/1/198)). 
+By setting `'add_conditionals'` to `'faes'`, the algorithm adds the current value of all sources to the conditioning set. This is meant to correct for instantaneous mixing in the sources ([Faes, 2013, Entropy 15(1)](http://www.mdpi.com/1099-4300/15/1/198)). 
 
 ```python
 analysis_opts = {
