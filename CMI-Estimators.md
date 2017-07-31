@@ -2,7 +2,7 @@ The choice of the estimator is of primary importance and the estimator must be s
 
 As of July 2017, the following estimators are available:
 
-### JIDT Estimators
+## JIDT Estimators
 
 * JidtDiscrete
     * JidtDiscreteAIS
@@ -20,14 +20,28 @@ As of July 2017, the following estimators are available:
     * JidtKraskovMI
     * JidtKraskovTE
 
-For a list of available JIDT estimators and their documentation, enter:
+For an updated list of available JIDT estimators and their documentation, enter:
 
 ```python
 import idtxl.estimators_jidt
 help(idtxl.estimators_jidt)
 ```
 
-For a list of available OpenCL estimators and their documentation, enter:
+### Example
+
+Use JIDT KSG estimator for Conditional Mutual Information (JidtKraskovCMI):
+
+```python
+analysis_opts = {'cmi_calc_name': 'JidtKraskovCMI'}
+```
+
+## OpenCL Estimators
+
+* OpenCLKraskov
+    * OpenCLKraskovCMI
+    * OpenCLKraskovMI
+
+For an updated list of available OpenCL estimators and their documentation, enter:
 
 ```python
 import idtxl.estimators_opencl
@@ -36,9 +50,8 @@ help(idtxl.estimators_opencl)
 
 ### Example
 
-Use JIDT KSG estimator for Conditional Mutual Information (JidtKraskovCMI):
+Use OpenCL KSG estimator for Conditional Mutual Information (OpenCLKraskovCMI):
 
 ```python
-analysis_opts = {'cmi_calc_name': 'JidtKraskovCMI'
-                }
+analysis_opts = {'cmi_calc_name': 'OpenCLKraskovCMI'}
 ```
