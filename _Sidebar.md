@@ -2,4 +2,4 @@
 
 [Full documentation](http://pwollstadt.github.io/IDTxl/)
 
-[Theoretical background](Theortical-Introduction)
+[Theoretical background](Theoretical-Introduction)
