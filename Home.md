@@ -58,9 +58,9 @@ If you are looking for a full and detailed picture of the theoretical background
 ## Tutorials
 
 * [Multivariate Transfer Entropy](Multivariate-Transfer-Entropy-estimation)
-    i) Import data
+    1\) Import data
         * [The Data Class](The-Data-Class)
-    ii) Define analysis options
+    2\) Define analysis options
         * [CMI Estimators in IDTxl](Estimators)
         * [Statistical Significance Tests](Statistical-Significance-Tests)
         * [Conditioning on specific variables](Conditioning-on-specific-variables)
