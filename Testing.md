@@ -1,6 +1,4 @@
-IDTxl uses the [`py.test`](https://pytest.org/latest/contents.html) package for testing.
-Go to their [quick start](https://pytest.org/latest/getting-started.html) website for 
-instructions on how to write and include unit tests.
+IDTxl uses the [`pytest`](https://docs.pytest.org/en/latest/getting-started.html) package for testing.
 
 Unit Tests
 ----------
@@ -21,7 +19,7 @@ IDTxl/
 
 Go to the `test` folder and call
 
-    $ py.test   # execute py.test with Python 3
+    $ pytest   # execute pytest with Python 3
 
 This starts the py.test module, which will automatically collect all 
 `test_*.py` or `*_test.py` files and execute them (see 
@@ -44,9 +42,9 @@ Some more ways to invoke unit tests with py.test (go
 [here](https://pytest.org/latest/usage.html) for a full documentation):
 
 ```bash
-    $ py.test -x            # stop after first failure
-    $ py.test --maxfail=2   # stop after two failures
-    $ py.test test_mod.py   # run tests in given module
+    $ pytest -x            # stop after first failure
+    $ pytest --maxfail=2   # stop after two failures
+    $ pytest test_mod.py   # run tests in given module
 ```
 
 If [`pytest-cov`](https://pypi.python.org/pypi/pytest-cov) is installed a report on code coverage can be created by calling 
@@ -55,7 +53,7 @@ If [`pytest-cov`](https://pypi.python.org/pypi/pytest-cov) is installed a report
     py.test --cov idtxl
 ```
 
-inside the test folder. (Running `py.test --cov-report html --cov idtxl` creates html output in a subfolder `htmlcov`.)
+inside the test folder. (Running `pytest --cov-report html --cov idtxl` creates html output in a subfolder `htmlcov`.)
 
 System Tests
 ------------
