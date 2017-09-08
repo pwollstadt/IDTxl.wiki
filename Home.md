@@ -73,6 +73,8 @@ If you are looking for a full and detailed picture of the theoretical background
     5) Plot inferred network
         * networkx interface
 
+* [Usage of core estimators](https://github.com/pwollstadt/IDTxl/wiki/Usage-of-core-estimators)
+
 * [Generate Synthetic Test Data](Synthetic-Test-Data)
     * Coupled Autoregressive processes
     * MuTE network
