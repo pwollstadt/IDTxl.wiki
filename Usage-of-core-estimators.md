@@ -1,4 +1,6 @@
-IDTxl allows access to core estimators to estimate basic information-theoretic quantities from data. IDTxl provides estimators for mutual information (MI), conditional mutual information (CMI), transfer entropy (TE), active information storage (AIS), and partial information decomposition (PID). The toolbox provides MI-, CMI-, TE-, and AIS-Estimators for discrete and continuous data, and for jointly Gaussian continuous data. 
+IDTxl allows access to core estimators to estimate basic information-theoretic quantities from data. Other than algorithms for network inference or the analysis of network dynamics, core-estimators provide no additional functionality like statistical testing or automatic embedding.
+
+IDTxl provides core estimators for mutual information (MI), conditional mutual information (CMI), transfer entropy (TE), active information storage (AIS), and partial information decomposition (PID). The toolbox provides MI-, CMI-, TE-, and AIS-Estimators for discrete and continuous data, and for jointly Gaussian continuous data. 
 
 IDTxl provides two implementations for MI- and CMI-estimators for (non-Gaussian) continuous data: a multithreaded Java-implementation (JidtKraskovCMI and JidtKraskovMI) and an OpenCL-implementation for the use with GPUs (OpenCLKraskovMI, OpenCLKraskovCMI). See the [Installation and Requirements](Installation-and-Requirements) page for software requirements to use either of the two estimator classes.
 
