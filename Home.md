@@ -26,24 +26,26 @@ You can test your installation of IDTxl and run your first Information Network I
 # Import classes
 from idtxl.multivariate_te import MultivariateTE
 from idtxl.data import Data
+from idtxl.visualise_graph import print_res_to_console, plot_network
 
 # 1) Generate test data
 dat = Data()
-dat.generate_mute_data(n_samples=1000, n_replications=10)
+dat.generate_mute_data(n_samples=1000, n_replications=5)
 
-# 2) Define analysis options
-analysis_opts = {'cmi_estimator': 'JidtKraskovCMI'}
+# 2) Initialise analysis object
+network_analysis = MultivariateTE()
 
-# 3) Initialise analysis object and define lags
-network_analysis = MultivariateTE(
-        max_lag_sources=5,
-        min_lag_sources=1,
-        options=analysis_opts)
+# 3) Define analysis settings
+settings = {'cmi_estimator': 'JidtGaussianCMI',
+            'max_lag_sources': 5,
+            'min_lag_sources': 1}
 
 # 4) Run analysis on whole network
-res = network_analysis.analyse_network(dat)
+res = network_analysis.analyse_network(settings, dat)
 
-# 5) Plot inferred network
+# 5) Plot inferred network to console and via matplotlib
+print_res_to_console(dat, res)
+plot_network(res=res, n_nodes=dat.n_processes)
 
 ```
 
