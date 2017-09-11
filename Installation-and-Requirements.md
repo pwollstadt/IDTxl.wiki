@@ -25,8 +25,6 @@ or whatever you called the directory you cloned the code to.
 * scipy
 * cffi
 * h5py (requires [libhdf5-dev](http://packages.ubuntu.com/trusty/libhdf5-dev))
-* networkx
-* seaborne
 
 IDTxl provides both CPU- and GPU-accelerated estimators, you have to install the requirements for at least one of the two setups. If you plan on using the GPU estimators, install:
 
@@ -38,6 +36,9 @@ If you plan on using the CPU estimators, install:
 * java jdk 1.6+ (e.g. openjdk)
 * libffi-dev
 
+If you want to use IDTxl's plotting routines, install:
+* networkx
+* matplotlib
 
 **Note:** Newer versions of JPype1 will most likely work, they just haven't been tested yet. Don't use Anaconda as it doesn't provide jpype1.
 Don't confuse jpype1 (which you'll need for IDTxl) with either jpype, or jpype1-py3.
