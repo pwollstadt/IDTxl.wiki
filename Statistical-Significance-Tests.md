@@ -2,7 +2,7 @@ The `stats` module provides the implementation of several statistical significan
 
 This tutorial shows how to specify the optional parameters for the five statistical significance tests used in the network inference algorithms. For a complete list of the parameters, refer to the [Documentation](https://pwollstadt.github.io/IDTxl/index.html). An account of the statistical significance tests is provided in the [Theoretical introduction](Theoretical-Introduction).
 
-All tests offer the possibility of specifying both the number of permutations and the critical alpha level; however, notice that the toolbox will raise an error if the specified alpha level is lower than the minimum attainable p-value (1/number of permutations).
+All tests offer the possibility of specifying both the number of permutations and the critical alpha level; however, notice that the toolbox will raise an error if the specified alpha level is lower than the minimum attainable p-value ($1/number of permutations$).
 
 ## Maximum test
 
