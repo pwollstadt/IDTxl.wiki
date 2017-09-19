@@ -65,10 +65,9 @@ If you are looking for a full and detailed picture of the theoretical background
             * [The Data Class](The-Data-Class)
         2) Define analysis settings
             * [CMI Estimators](CMI-Estimators)
+            * [Source and Target Lags](Source-and-Target-Lags)
             * [Statistical Significance Tests](Statistical-Significance-Tests)
             * [Conditioning on specific variables](Conditioning-on-specific-variables)
-        3) Initialise analysis object and define lags
-            * [Source and Target Lags](Source-and-Target-Lags)
         4) Run analysis
             * [Single Target _mTE_ analysis](Single-Target-mTE-analysis)
             * [Network _mTE_ analysis](Network-mTE-analysis)
