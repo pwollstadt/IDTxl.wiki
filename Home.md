@@ -76,7 +76,7 @@ If you are looking for a full and detailed picture of the theoretical background
         5) Plot inferred network
             * networkx interface
 
-    * Bivariate TE
+    * Bivariate TE / Granger causality
 
 * Algorithms for node dynamics
     * Active Information Storage
