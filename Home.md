@@ -59,23 +59,27 @@ If you are looking for a full and detailed picture of the theoretical background
 
 ## Tutorials
 
-* Multivariate Transfer Entropy
-    1) Import data
-        * [The Data Class](The-Data-Class)
-    2) Define analysis options
-        * [CMI Estimators](CMI-Estimators)
-        * [Statistical Significance Tests](Statistical-Significance-Tests)
-        * [Conditioning on specific variables](Conditioning-on-specific-variables)
-    3) Initialise analysis object and define lags
-        * [Source and Target Lags](Source-and-Target-Lags)
-    4) Run analysis
-        * [Single Target _mTE_ analysis](Single-Target-mTE-analysis)
-        * [Network _mTE_ analysis](Network-mTE-analysis)
-        * [Results Dictionary](Results-Dictionary)
-    5) Plot inferred network
-        * networkx interface
+* Algorithms for network inference
+    * Multivariate Transfer Entropy
+        1) Import data
+            * [The Data Class](The-Data-Class)
+        2) Define analysis options
+            * [CMI Estimators](CMI-Estimators)
+            * [Statistical Significance Tests](Statistical-Significance-Tests)
+            * [Conditioning on specific variables](Conditioning-on-specific-variables)
+        3) Initialise analysis object and define lags
+            * [Source and Target Lags](Source-and-Target-Lags)
+        4) Run analysis
+            * [Single Target _mTE_ analysis](Single-Target-mTE-analysis)
+            * [Network _mTE_ analysis](Network-mTE-analysis)
+            * [Results Dictionary](Results-Dictionary)
+        5) Plot inferred network
+            * networkx interface
 
-* [Usage of core estimators](https://github.com/pwollstadt/IDTxl/wiki/Usage-of-core-estimators)
+    * Bivariate TE
+
+* Core estimators
+    * [Usage](https://github.com/pwollstadt/IDTxl/wiki/Usage-of-core-estimators)
 
 * [Generate Synthetic Test Data](Synthetic-Test-Data)
     * Coupled Autoregressive processes
