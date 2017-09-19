@@ -1,4 +1,4 @@
-In order to enforce the inclusion of specific variables in the conditioning set, add the `'add_conditionals'` key in the analysis options dictionary and provide the list of variables to include. Each variable is defined as a tuple `(process index, lag)`, e.g. `(0, 3)` corresponds to the variable in process 0 with a lag of 3 samples with respect to the target.
+In order to enforce the inclusion of specific variables in the conditioning set, add the `'add_conditionals'` key in the analysis settings dictionary and provide the list of variables to include. Each variable is defined as a tuple `(process index, lag)`, e.g. `(0, 3)` corresponds to the variable in process 0 with a lag of 3 samples with respect to the target.
 
 ```python
 analysis_opts = {
