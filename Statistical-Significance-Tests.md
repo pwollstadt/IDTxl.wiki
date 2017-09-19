@@ -1,6 +1,6 @@
 The `stats` module provides the implementation of several statistical significance tests.
 
-This tutorial shows how to specify the optional parameters for the five statistical significance used in the network inference algorithms. For a complete account of the statistical tests and their parameters, refer to the [Documentation](https://pwollstadt.github.io/IDTxl/index.html).
+This tutorial shows how to specify the optional parameters for the five statistical significance tests used in the network inference algorithms. For a complete list of the parameters, refer to the [Documentation](https://pwollstadt.github.io/IDTxl/index.html). An account of the statistical significance tests is provided in the [Theoretical introduction](Theoretical-Introduction).
 
 ## Maximum test
 
