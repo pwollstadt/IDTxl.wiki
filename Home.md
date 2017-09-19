@@ -60,10 +60,10 @@ If you are looking for a full and detailed picture of the theoretical background
 ## Tutorials
 
 * Algorithms for network inference
-    * Multivariate Transfer Entropy
+    * Multivariate Transfer Entropy / Granger causality
         1) Import data
             * [The Data Class](The-Data-Class)
-        2) Define analysis options
+        2) Define analysis settings
             * [CMI Estimators](CMI-Estimators)
             * [Statistical Significance Tests](Statistical-Significance-Tests)
             * [Conditioning on specific variables](Conditioning-on-specific-variables)
