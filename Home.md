@@ -79,7 +79,7 @@ If you are looking for a full and detailed picture of the theoretical background
     * Bivariate TE
 
 * Core estimators
-    * [Usage](https://github.com/pwollstadt/IDTxl/wiki/Usage-of-core-estimators)
+    * [General usage](https://github.com/pwollstadt/IDTxl/wiki/Usage-of-core-estimators)
 
 * [Generate Synthetic Test Data](Synthetic-Test-Data)
     * Coupled Autoregressive processes
