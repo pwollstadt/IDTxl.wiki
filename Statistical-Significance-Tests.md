@@ -10,28 +10,40 @@ Some general considerations:
 
 ```python
 settings = {'n_perm_max_stat': 200,
-            'alpha_max_stat': 0.05}
+            'alpha_max_stat': 0.05,
+            'permute_in_time': False}
+```
+
+Alternatively, enforce the surrogate generation by shuffling over time:
+
+```python
+settings = {'n_perm_max_stat': 200,
+            'alpha_max_stat': 0.05,
+            'permute_in_time': True}
 ```
 
 ## Minimum test
 
 ```python
 settings = {'n_perm_min_stat': 200,
-            'alpha_min_stat': 0.05}
+            'alpha_min_stat': 0.05,
+            'permute_in_time': False}
 ```
 
 ## Omnibus test
 
 ```python
 settings = {'n_perm_omnibus': 500,
-            'alpha_omnibus': 0.05}
+            'alpha_omnibus': 0.05,
+            'permute_in_time': False}
 ```
 
 ## Sequential maximum test
 
 ```python
 settings = {'n_perm_max_seq': 500,
-            'alpha_max_seq': 0.05}
+            'alpha_max_seq': 0.05,
+            'permute_in_time': False}
 ```
 
 ## FDR correction
