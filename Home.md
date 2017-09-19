@@ -99,6 +99,8 @@ Developer's section
 * [Testing](https://github.com/pwollstadt/IDTxl/wiki/Testing)
 * [Package IDTXL](https://github.com/pwollstadt/IDTxl/wiki/IDTxl-Packaging)
 * [Adding a new estimator to IDTxl](https://github.com/pwollstadt/IDTxl/wiki/Adding-a-new-estimator-to-IDTxl)
+* Generate UML structure
+* List of variable names
 
 Misc
 ----
