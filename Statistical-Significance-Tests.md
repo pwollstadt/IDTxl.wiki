@@ -14,7 +14,7 @@ settings = {'n_perm_max_stat': 200,
             'permute_in_time': False}
 ```
 
-Alternatively, enforce the surrogate generation by shuffling over time:
+Alternatively, enforce the surrogate data generation by shuffling over time:
 
 ```python
 settings = {'n_perm_max_stat': 200,
