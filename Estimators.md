@@ -1,8 +1,6 @@
-The choice of the estimator is of primary importance and the estimator must be specified in the analysis settings dictionary.
+The choice of the CMI estimator is of primary importance and the estimator must be specified in the analysis settings dictionary.
 
-The toolbox provides MI-, CMI-, TE-, and AIS-Estimators for discrete and continuous data, and for jointly Gaussian continuous data. 
-
-IDTxl provides two implementations for MI- and CMI-estimators for (non-Gaussian) continuous data: a multithreaded Java-implementation (JidtKraskovCMI and JidtKraskovMI) and an OpenCL-implementation for the use with GPUs (OpenCLKraskovMI, OpenCLKraskovCMI). See the [Installation and Requirements](Installation-and-Requirements) page for software requirements to use either of the two estimator classes.
+Different CMI estimators are available for discrete data, jointly Gaussian continuous data, and non-linear continuous data. In the latter case (non-linear, non-Gaussian continuous data), two alternatives are available: a multithreaded Java-implementation (JidtKraskovCMI) and an OpenCL-implementation (OpenCLKraskovCMI, to be run on GPUs). See the [Installation and Requirements](Installation-and-Requirements) page for software requirements to use either of the two estimator classes.
 
 ### Example
 
@@ -13,6 +11,8 @@ settings = {'cmi_estimator': 'JidtKraskovCMI'}
 ```
 
 ## JIDT Estimators
+
+The JIDT estimators for AIS, CMI, MI, TE ar
 
 As of July 2017, the following estimators are available:
 
