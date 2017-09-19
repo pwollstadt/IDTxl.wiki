@@ -68,7 +68,7 @@ If you are looking for a full and detailed picture of the theoretical background
             * [Conditioning on specific variables](Conditioning-on-specific-variables)
         3) Run analysis
             * [Single Target analysis](Single-Target-analysis)
-            * [Network analysis](Network-analysis)
+            * [Network analysis](Whole-network-analysis)
             * [Results Dictionary](Results-Dictionary)
         4) Plot inferred network
             * networkx interface
