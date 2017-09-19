@@ -32,13 +32,13 @@ from idtxl.visualise_graph import print_res_to_console, plot_network
 dat = Data()
 dat.generate_mute_data(n_samples=1000, n_replications=5)
 
-# b) Initialise analysis object and define analysis settings
+# b) Initialise analysis object and define settings
 network_analysis = MultivariateTE() 
 settings = {'cmi_estimator': 'JidtGaussianCMI',
             'max_lag_sources': 5,
             'min_lag_sources': 1}
 
-# c) Run analysis on whole network
+# c) Run analysis
 res = network_analysis.analyse_network(settings, dat)
 
 # d) Plot inferred network to console and via matplotlib
@@ -66,11 +66,11 @@ If you are looking for a full and detailed picture of the theoretical background
             * [Source and Target Lags](Source-and-Target-Lags)
             * [Statistical Significance Tests](Statistical-Significance-Tests)
             * [Conditioning on specific variables](Conditioning-on-specific-variables)
-        4) Run analysis
+        3) Run analysis
             * [Single Target _mTE_ analysis](Single-Target-mTE-analysis)
             * [Network _mTE_ analysis](Network-mTE-analysis)
             * [Results Dictionary](Results-Dictionary)
-        5) Plot inferred network
+        4) Plot inferred network
             * networkx interface
 
     * Bivariate TE / Granger causality
