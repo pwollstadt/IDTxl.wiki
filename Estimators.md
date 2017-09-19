@@ -1,4 +1,4 @@
-The choice of the estimator is of primary importance and the estimator must be specified in the analysis options dictionary.
+The choice of the estimator is of primary importance and the estimator must be specified in the analysis settings dictionary.
 
 ### Example
 
