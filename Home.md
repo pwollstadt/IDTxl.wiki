@@ -65,10 +65,10 @@ If you are looking for a full and detailed picture of the theoretical background
             * [CMI Estimators](CMI-Estimators)
             * [Source and Target Lags](Source-and-Target-Lags)
             * [Statistical Significance Tests](Statistical-Significance-Tests)
-            * [Conditioning on specific variables](Conditioning-on-specific-variables)
+            * [Conditioning on specific variables](Conditioning-on-Specific-Variables)
         3) Run analysis
             * [Single Target analysis](Single-Target-analysis)
-            * [Whole Network analysis](Whole-network-analysis)
+            * [Whole Network analysis](Whole-Network-Analysis)
             * [Results Dictionary](Results-Dictionary)
         4) Plot inferred network
             * networkx interface
