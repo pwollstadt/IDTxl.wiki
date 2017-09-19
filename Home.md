@@ -67,8 +67,8 @@ If you are looking for a full and detailed picture of the theoretical background
             * [Statistical Significance Tests](Statistical-Significance-Tests)
             * [Conditioning on specific variables](Conditioning-on-specific-variables)
         3) Run analysis
-            * [Single Target _mTE_ analysis](Single-Target-mTE-analysis)
-            * [Network _mTE_ analysis](Network-mTE-analysis)
+            * [Single Target analysis](Single-Target-analysis)
+            * [Network analysis](Network-analysis)
             * [Results Dictionary](Results-Dictionary)
         4) Plot inferred network
             * networkx interface
