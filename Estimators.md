@@ -16,21 +16,9 @@ The JIDT estimators for AIS, CMI, MI, TE ar
 
 As of July 2017, the following estimators are available:
 
-* JidtDiscrete
-    * JidtDiscreteAIS
-    * JidtDiscreteCMI
-    * JidtDiscreteMI
-    * JidtDiscreteTE
-* JidtGaussian
-    * JidtGaussianAIS
-    * JidtGaussianCMI
-    * JidtGaussianMI
-    * JidtGaussianTE
-* JidtKraskov
-    * JidtKraskovAIS
-    * JidtKraskovCMI
-    * JidtKraskovMI
-    * JidtKraskovTE
+* JidtDiscreteCMI
+* JidtGaussianCMI
+* JidtKraskovCMI
 
 For an updated list of available JIDT estimators and their documentation, enter:
 
@@ -41,9 +29,7 @@ help(idtxl.estimators_jidt)
 
 ## OpenCL Estimators
 
-* OpenCLKraskov
-    * OpenCLKraskovCMI
-    * OpenCLKraskovMI
+* OpenCLKraskovCMI
 
 For an updated list of available OpenCL estimators and their documentation, enter:
 
