@@ -78,8 +78,19 @@ If you are looking for a full and detailed picture of the theoretical background
 
     * Bivariate TE
 
+* Algorithms for node dynamics
+    * Active Information Storage
+    * Entropy
+
 * Core estimators
     * [General usage](https://github.com/pwollstadt/IDTxl/wiki/Usage-of-core-estimators)
+
+* Input/Output
+    * MATLAB importer
+    * FieldTrip importer
+    * Neo importer
+    * Export networkx graph object
+    * Export to BrainNet viewer
 
 * [Generate Synthetic Test Data](Synthetic-Test-Data)
     * Coupled Autoregressive processes
