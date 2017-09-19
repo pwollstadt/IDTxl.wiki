@@ -1,4 +1,4 @@
-IDTxl allows access to core estimators to estimate basic information-theoretic quantities from data. Other than algorithms for network inference or the analysis of network dynamics, core-estimators provide no additional functionality like statistical testing or automatic embedding.
+IDTxl allows access to core estimators to estimate basic information-theoretic quantities from data. Core-estimators provide no additional functionality like statistical testing or automatic embedding (which are part of the algorithms for [network inference]() or the [analysis of network dynamics]()).
 
 IDTxl provides core estimators for mutual information (MI), conditional mutual information (CMI), transfer entropy (TE), active information storage (AIS), and partial information decomposition (PID). The toolbox provides MI-, CMI-, TE-, and AIS-Estimators for discrete and continuous data, and for jointly Gaussian continuous data. 
 
