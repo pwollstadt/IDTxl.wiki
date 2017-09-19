@@ -29,8 +29,8 @@ from idtxl.data import Data
 from idtxl.visualise_graph import print_res_to_console, plot_network
 
 # a) Generate test data
-dat = Data()
-dat.generate_mute_data(n_samples=1000, n_replications=5)
+data = Data()
+data.generate_mute_data(n_samples=1000, n_replications=5)
 
 # b) Initialise analysis object and define settings
 network_analysis = MultivariateTE() 
@@ -39,11 +39,11 @@ settings = {'cmi_estimator': 'JidtGaussianCMI',
             'min_lag_sources': 1}
 
 # c) Run analysis
-res = network_analysis.analyse_network(settings, dat)
+results = network_analysis.analyse_network(settings=settings, data=data)
 
 # d) Plot inferred network to console and via matplotlib
-print_res_to_console(dat, res)
-plot_network(res=res, n_nodes=dat.n_processes)
+print_res_to_console(data=data, results=results)
+plot_network(results=results, n_nodes=data.n_processes)
 
 ```
 
