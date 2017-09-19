@@ -4,7 +4,7 @@ IDTxl provides core estimators for mutual information (MI), conditional mutual i
 
 IDTxl provides two implementations for MI- and CMI-estimators for (non-Gaussian) continuous data: a multithreaded Java-implementation (JidtKraskovCMI and JidtKraskovMI) and an OpenCL-implementation for the use with GPUs (OpenCLKraskovMI, OpenCLKraskovCMI). See the [Installation and Requirements](Installation-and-Requirements) page for software requirements to use either of the two estimator classes.
 
-The following script lists all available core estimators and their basic usage:
+The following script lists all available core estimators and their basic usage (as of July 2017):
 
 ```python
 import numpy as np
