@@ -3,10 +3,8 @@
 The maximum source lag and the minimum source lag are required parameters.
 
 ```python
-network_analysis = MultivariateTE(
-        max_lag_sources=16,
-        min_lag_sources=6,
-        options=analysis_opts)
+settings = {'max_lag_sources': 16,
+            'min_lag_sources': 6}
 ```
 
 ### Target Lag
