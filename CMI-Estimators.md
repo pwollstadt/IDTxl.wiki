@@ -1,6 +1,6 @@
 The choice of the CMI estimator is of primary importance and the estimator must be specified in the analysis settings dictionary.
 
-Different CMI estimators are available for discrete data, jointly Gaussian continuous data, and non-linear continuous data. In the latter case (non-linear continuous data), two alternatives are available: a multithreaded Java-implementation (JidtKraskovCMI) and an OpenCL-implementation (OpenCLKraskovCMI, to be run on GPUs). See the [Installation and Requirements](Installation-and-Requirements) page for software requirements to use either of the two estimator classes.
+Different CMI estimators are available for discrete data, jointly Gaussian continuous data, and non-linear continuous data. For non-linear continuous data, two alternatives are available: a multithreaded Java-implementation (JidtKraskovCMI) and an OpenCL-implementation (OpenCLKraskovCMI, to be run on GPUs). See the [Installation and Requirements](Installation-and-Requirements) page for software requirements to use either of the two estimator classes.
 
 ### Example
 
