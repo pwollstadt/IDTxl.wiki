@@ -42,8 +42,8 @@ settings = {'cmi_estimator': 'JidtGaussianCMI',
 results = network_analysis.analyse_network(settings=settings, data=data)
 
 # d) Plot inferred network to console and via matplotlib
-print_res_to_console(data=data, results=results)
-plot_network(results=results, n_nodes=data.n_processes)
+print_res_to_console(data=data, res=results)
+plot_network(res=results, n_nodes=data.n_processes)
 
 ```
 
