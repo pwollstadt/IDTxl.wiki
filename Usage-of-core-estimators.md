@@ -20,7 +20,8 @@ from idtxl.estimators_pid import SydneyPID, TartuPID
 # Generate Gaussian test data
 covariance = 0.4
 n = 10000
-expected_mi = np.log(1 / (1 - np.power(covariance, 2)))
+corr = covariance / (1 * np.sqrt(np.power(covariance, 2) + np.power((1-covariance), 2)))
+expected_mi = -0.5 * np.log(1 - np.power(corr, 2))
 source_cor = np.random.normal(0, 1, size=n)  # correlated src
 source_uncor = np.random.normal(0, 1, size=n)  # uncorrelated src
 target = (covariance * source_cor +
