@@ -85,7 +85,7 @@ The function writes two text files, `[file_name].edge` and `[file_name].node`, t
 Further, the object `results` has the following attributes:
 
 ```python
-results.data  # information regarding the data used for analysis
+results.data_properties  # information regarding the data used for analysis
 results.fdr_correction  # FDR-corrected results
 results.settings  # settings used for analysis
 results.adjacency_matrix  # adjacency matrix of the inferred network
@@ -96,7 +96,7 @@ results.targets_analysed  # list of targets analysed
 Calling the `data` attribute lists properties of the data that went into the analysis:
 
 ```python
-In [8]: results.data
+In [8]: results.data_properties
 Out[8]: {'n_realisations': 4950, 'normalised': True, 'n_nodes': 5}
 ```
 
@@ -152,7 +152,7 @@ Out[10]:
 Note that all dictionary entries can also be accessed via dot-notation for convenience:
 
 ```python
-In [11]: results.data.n_nodes
+In [11]: results.data_properties.n_nodes
 Out[11]: 5
 In [12]: results.settings.alpha_max_stat
 Out[12]: 0.05
@@ -217,7 +217,7 @@ results.adjacency_matrix_comparison  # True if the comparison showed significant
 results.adjacency_matrix_pvalue  # p-value for all links
 
 results.adjacency_matrix_diff_abs  # absolute differences in network measure
-results.data  # information regarding the data used for analysis
+results.data_properties  # information regarding the data used for analysis
 results.settings  # settings used for comparison
 results.single_target  # detailed results for individual targets
 results.surrogate_distributions  # surrogate distribution for each link used for statistical test
@@ -227,7 +227,7 @@ results.targets_analysed  # list of targets analysed
 Calling the `data` attribute lists properties of the data that went into the analysis:
 
 ```python
-In [9]: results.data
+In [9]: results.data_properties
 Out[9]: {'n_realisations': 4950, 'normalised': True, 'n_nodes': 5}
 ```
 
@@ -272,7 +272,7 @@ Out[11]:
 Note that all dictionary entries can also be accessed via dot-notation for convenience:
 
 ```python
-In [12]: results.data.n_nodes
+In [12]: results.data_properties.n_nodes
 Out[12]: 5
 In [13]: results.settings.n_perm_max_stat
 Out[13]: 50
@@ -305,7 +305,7 @@ results = network_analysis.analyse_network(settings, data, processes)
 The object `results` has the following attributes:
 
 ```python
-results.data  # information regarding the data used for analysis
+results.data_properties  # information regarding the data used for analysis
 results.fdr_correction  # FDR-corrected results
 results.processes_analysed  # list of processes analysed
 results.settings  # settings used for analysis
@@ -316,7 +316,7 @@ results.single_process  # detailed results for individual processes
 Calling the `data` attribute lists properties of the data that went into the analysis:
 
 ```python
-In [1]: results.data
+In [1]: results.data_properties
 Out[1]: {'n_nodes': 5, 'n_realisations': 475, 'normalised': True}
 ```
 
@@ -363,7 +363,7 @@ Out[3]:
 Note that all dictionary entries can also be accessed via dot-notation for convenience:
 
 ```python
-In [4]: results.data.n_nodes
+In [4]: results.data_properties.n_nodes
 Out[4]: 5
 In [5]: results.settings.alpha_max_stat
 Out[5]: 0.05
@@ -407,7 +407,7 @@ results = pid_analysis.analyse_network(settings, data, targets, sources)
 The object `results` has the following attributes:
 
 ```python
-results.data  # information regarding the data used for analysis
+results.data_properties  # information regarding the data used for analysis
 results.adjacency_matrix # # adjacency matrix of the interactions analysed
 results.targets_analysed  # list of targets analysed
 results.settings  # settings used for analysis
@@ -417,7 +417,7 @@ results.single_target  # detailed results for individual targets
 Calling the `data` attribute lists properties of the data that went into the analysis:
 
 ```python
-In [1]: results.data
+In [1]: results.data_properties
 Out[1]: {'n_nodes': 3, 'n_realisations': 199, 'normalised': False}
 ```
 
