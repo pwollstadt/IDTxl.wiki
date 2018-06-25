@@ -30,11 +30,6 @@ results = pickle.load(open('results.p', 'rb'))
 ```
 
 ## `ResultsNetworkInference()`
-
-%TODO explain how to access FDR results, add FDR attribute to calls
-%TODO check: the order of the explanation should follow how the user can gain
-increasingly more insight into the results (already in place for the AIS algo)
-
 Returned by all algorithms that infer effective networks, (e.g., `MultivariateTE()`, `BivariateMI()`):
 
 ```python
