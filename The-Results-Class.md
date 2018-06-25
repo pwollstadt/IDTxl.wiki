@@ -17,6 +17,12 @@ All results classes offer dot-notation to access dictionary entries, e.g.,
 
 Results classes that handle networks (e.g., `ResultsNetworkInference()`) provide functionality to export networks as `networkx` graph objects. The networkx package in turn allows to export these objects to a variety of graph visualisation tools (see for example [here](https://networkx.github.io/documentation/networkx-1.10/reference/drawing.html)).
 
+Jump to section:
+- [`ResultsNetworkInference()`](https://github.com/pwollstadt/IDTxl/wiki/The-Results-Class#resultsnetworkinference)
+- [`ResultsNetworkComparison()`](https://github.com/pwollstadt/IDTxl/wiki/The-Results-Class#resultsnetworkcomparison)
+- [`ResultsSingleProcessAnalysis()`](https://github.com/pwollstadt/IDTxl/wiki/The-Results-Class#resultssingleprocessanalysis)
+- [`ResultsPartialInformationDecomposition()`](https://github.com/pwollstadt/IDTxl/wiki/The-Results-Class#resultspartialinformationdecomposition)
+
 ## Loading and saving results
 
 Instances of `Results()` objects can be pickled:
