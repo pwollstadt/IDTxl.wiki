@@ -354,7 +354,7 @@ signifcant active information storage. Detailed results for each process can be
 obtained by calling
 
 ```python
-In [2]: results.get_single_process(process=1)
+In [2]: results.get_single_process(process=1, fdr=True)
 Out[2]:
 {'ais': 0.08630697271414345,  # total AIS
  'ais_pval': 0.002,  # p-value of total AIS
@@ -362,6 +362,11 @@ Out[2]:
  'current_value': (1, 5),  # current_value: (process index, absolute samples)
  'selected_vars': [(1, 4)]}  # selected variables in the process' past
 ```
+
+The parameter `fdr` returns FDR-corrected results. FDR-correction controls the
+false discovery rate over all analyzed targets. See the wiki page
+on [Statistics](https://github.com/pwollstadt/IDTxl/wiki/Statistics) and the
+paper by [Benjamini et al. (1995)](http://www.math.tau.ac.il/~ybenja/MyPapers/benjamini_hochberg1995.pdf) for details.
 
 Additionally, the object `results` has the following attributes:
 
