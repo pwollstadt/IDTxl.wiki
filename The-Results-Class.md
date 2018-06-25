@@ -454,21 +454,13 @@ Out[60]:
 {'current_value': (1, 1),
  'num_err': (2.7734070595641924e-10, 0.0, 0.0),
  'unq_s1': 0.0018811507166433591,  # unique information in source 1
- 'unq_s1_p_val': 1.0,  # p-value unique information (not yet implemented)
- 'unq_s1_sign': False,  # significance unique information (not yet implemented)
  'unq_s2': -1.3723754144808186e-09,  # unique information in source 2
- 'unq_s2_p_val': 1.0,  # p-value unique information (not yet implemented)
- 'unq_s2_sign': False,  # significance unique information (not yet implemented)
  'selected_vars_sources': [(0, 1), (2, 1)],  # source variables used in PID estimation
- 'shd_p_val': 1.0,  # p-value unique information (not yet implemented)
  'shd_s1_s2': 0.000106651366567541,  # shared information between source 1 and 2
- 'shd_sign': False,  # significance unique information (not yet implemented)
  'solver': 'ECOS http://www.embotech.com/ECOS',  # solver used
  'source_1': [(0, 1)],  # variables from source 1
  'source_2': [(2, 1)],  # variables from source 2
- 'syn_p_val': 1.0,  # p-value synergy (not yet implemented)
- 'syn_s1_s2': 0.0076602620069411431,  # synergy between source 1 and 2
- 'syn_sign': False}  # significance synergy (not yet implemented)
+ 'syn_s1_s2': 0.0076602620069411431}  # synergy between source 1 and 2
 ```
 
 The object `results` has the following attributes:
