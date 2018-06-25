@@ -345,7 +345,7 @@ results = network_analysis.analyse_network(settings, data, processes)
 Calling
 
 ```python
-In [1]: results.get_significant_processes()
+In [1]: results.get_significant_processes(fdr=True)
 Out[1]: array([ True,  True,  True], dtype=bool)
 ```
 
