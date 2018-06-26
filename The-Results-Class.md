@@ -249,7 +249,7 @@ Detailed results for the comparison of individual targets can be accessed as
 dictionaries:
 
 ```python
-In [3]: results.get_single_target(1, fdr=False)
+In [3]: results.get_single_target(1)
 Out[3]:
 {'selected_vars_sources': [(0, 2), (0, 1)],  # past source variables used for TE estimation (union of past variables for target 1 in res_0 and res_1)
  'selected_vars_target': [(1, 4), (1, 1), (1, 2), (1, 3)],  # past target variables used for TE estimation (union of past variables for target 1 in res_0 and res_1)
