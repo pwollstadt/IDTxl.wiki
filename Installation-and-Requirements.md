@@ -28,7 +28,7 @@ or whatever you called the directory you cloned the code to.
 
 IDTxl provides both CPU- and GPU-accelerated estimators, you have to install the requirements for at least one of the two setups. If you plan on using the GPU estimators, install:
 
-* pyopencl 2015.1 (try your distribution's package manager or see [installation guide](https://wiki.tiker.net/PyOpenCL/Installation/Linux))
+* pyopencl 2015.1 (see [installation guide](https://wiki.tiker.net/PyOpenCL/Installation/Linux), it is recommended to install pyopencl via your distribution's package manager)
 
 If you plan on using the CPU estimators, install:
 
