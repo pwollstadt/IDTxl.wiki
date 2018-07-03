@@ -15,7 +15,7 @@ settings = {'cmi_estimator': 'JidtKraskovCMI'}
 As of July 2017, the following estimators are available:
 
 * JidtDiscreteCMI (for discrete data)
-* JidtGaussianCMI (for jointly Gaussian continuous data. Equivalent to Granger causality)
+* JidtGaussianCMI (for jointly Gaussian continuous data, equivalent to Granger causality when used for Transfer Entropy estimation)
 * JidtKraskovCMI (for non-linear continuous data)
 
 For an updated list of available JIDT estimators and their documentation, enter:
