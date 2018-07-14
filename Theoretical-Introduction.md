@@ -1,5 +1,3 @@
-# Multivariate transfer entropy estimation
-
 This tutorial provides a short introduction to multivariate transfer entropy estimation. Wherever possible, we point to the literature for a more in-depth treatment of the topics discussed. For code examples see the [tutorial section](https://github.com/pwollstadt/IDTxl/wiki#tutorials) in the Wiki.
 
 ## Why *multivariate* transfer entropy estimation?
@@ -58,16 +56,16 @@ The greedy algorithm operates in five steps:
 
 2) Select variables from Y's past<sup>1</sup>: iteratively test candidates _c ∈ **C**<sub>Y</sub>_:
     * For each candidate, c, estimate its information contribution to _Y<sub>n</sub>_ as _I(c ; Y<sub>n</sub> | **Z**)_
-    * Find the candidate with maximum information contribution, _c*_, and perform a  significance test<sup>2</sup>; if significant, add _c*_ to **Z** and remove it from  **C**<sub>Y</sub>. We use a so-called [maximum statistic]() to test for significance while controlling the FWER.
+    * Find the candidate with maximum information contribution, _c*_, and perform a  significance test<sup>2</sup>; if significant, add _c*_ to **Z** and remove it from  **C**<sub>Y</sub>. We use a so-called [maximum statistic](https://github.com/pwollstadt/IDTxl/wiki/Theoretical-Introduction#maximum-statistic) to test for significance while controlling the FWER.
     * Terminate if _I(c* ; Y<sub>n</sub> | **Z**)_ is not significant or **C**<sub>Y</sub> is empty.
 
 3) Find variables in **X**'s past: Define a set of candidate variables **X**'s past, **C<sub>X</sub>**. Iteratively test and include candidates in **C<sub>X</sub>** following the procedure described in step 2.
 
-4) Prune **Z**: Test for and remove redundant variables in **Z** using a so-called [minimum statistic](). The minimum statistic computes the conditional mutual information between every selected variable in **Z** and the current value, conditional on all remaining variables in **Z**. If a selected variable's information contribution is no longer significant when conditioning on the full set of selected variables, it is removed. See [Lizier, 2012, Max Planck Preprint No. 25](https://www.mis.mpg.de/preprints/2012/preprint2012_25.pdf).
+4) Prune **Z**: Test for and remove redundant variables in **Z** using a so-called [minimum statistic](https://github.com/pwollstadt/IDTxl/wiki/Theoretical-Introduction#minimum-statistic). The minimum statistic computes the conditional mutual information between every selected variable in **Z** and the current value, conditional on all remaining variables in **Z**. If a selected variable's information contribution is no longer significant when conditioning on the full set of selected variables, it is removed. See [Lizier, 2012, Max Planck Preprint No. 25](https://www.mis.mpg.de/preprints/2012/preprint2012_25.pdf).
 
 5) Perform statistical tests on final set **Z**:
-    * Perform an [omnibus test]() to test the collective information transfer from all informative source variables into the target, _I(**Z<sub>X</sub>** ; Y<sub>n</sub> |**Z**<sub>Y</sub> )_; the omnibus p-value is used later for correction of the FWER on the network level.
-    * If the omnibus test is significant, perform a [sequential maximum statistic]() on each selected variable _z ∈ **Z**_ to obtain each variable's final information contribution and p-value
+    * Perform an [omnibus test](https://github.com/pwollstadt/IDTxl/wiki/Theoretical-Introduction#omnibus-test) to test the collective information transfer from all informative source variables into the target, _I(**Z<sub>X</sub>** ; Y<sub>n</sub> |**Z**<sub>Y</sub> )_; the omnibus p-value is used later for correction of the FWER on the network level.
+    * If the omnibus test is significant, perform a [sequential maximum statistic](https://github.com/pwollstadt/IDTxl/wiki/Theoretical-Introduction#sequential-maximum-statistic) on each selected variable _z ∈ **Z**_ to obtain each variable's final information contribution and p-value
 
 Finally, the mTE between a single source _X<sub>i</sub>_ and target _Y_ can be computed from the inferred non-uniform embedding **Z**: collect from **Z** all of _X<sub>i</sub>_'s selected past variables, __X<sub>i</sub>__, and calculate the mTE as _I(**X<sub>i</sub>** ; Y<sub>n</sub> | **Z**\\**X<sub>i</sub>**)_. Note that time lag between  _X<sub>i</sub>_'s selected past variables and the current value at time _n_ indicates the information-transfer delay ([Wibral, 2013, PLOS 8(2)](https://www.ncbi.nlm.nih.gov/pubmed/23468850)). The delay can be estimated as the lag of the past variable with the maximum individual information contribution (the maximum contribution is indicated either by the maximum raw TE estimate or by the minimum p-value over all variables from that source).
 
