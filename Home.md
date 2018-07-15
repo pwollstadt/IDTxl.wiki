@@ -63,7 +63,7 @@ IDTxl implements a greedy, iterative algorithm for mTE estimation that has been 
 
 ### Want to know more?
 
-We encourage you to read the [short theoretical introduction](Theoretical-Introduction).
+We encourage you to read our [short theoretical introduction](Theoretical-Introduction).
 
 If you are looking for a full and detailed picture of the theoretical background, refer to the [Literature](https://github.com/pwollstadt/IDTxl#references).
 
