@@ -9,7 +9,9 @@ settings = {'max_lag_sources': 16,
 
 ### Target Lag
 
-As discussed in the [Theoretical Introduction](Theoretical-Introduction), the minimum target lag is always set to 1 sample, to ensure self-prediction optimality ([Wibral, 2013, PLOS 8(2)](https://www.ncbi.nlm.nih.gov/pubmed/23468850)). However, it is possible to specify the maximum target lag (if not specified, it will be set to be equal to the maximum source lag).
+For transfer entropy estimation, additionally, a maximum lag for the target can be set. If the lag is not specified, it will be set to be equal to the maximum source lag.
+
+The minimum target lag is always set to 1 sample, to ensure so-called self-prediction optimality ([Wibral, 2013, PLOS 8(2)](https://www.ncbi.nlm.nih.gov/pubmed/23468850)). This is further discussed in the Wiki's [Theoretical Introduction](Theoretical-Introduction).
 
 ```python
 settings = {'max_lag_sources': 16,
@@ -19,7 +21,7 @@ settings = {'max_lag_sources': 16,
 
 ### Sub-sampling
 
-It is also possible to only include a subset of the past samples into the candidate sets. The parameter `'tau_sources'` can be set to sub-sample the past of the sources, _i.e._ only adding every _i<sup>th</sup>_ sample. Similarly for `'tau_target'`:
+It is also possible to only include a subset of the past samples into the candidate sets. The parameter `'tau_sources'` can be set to sub-sample the past of the sources, _i.e._ only adding every _i<sup>th</sup>_ sample. The same can be set for the target by specifying `'tau_target'`:
 
 ```python
 settings = {'max_lag_sources': 16,
@@ -31,4 +33,4 @@ settings = {'max_lag_sources': 16,
 
 This results in the following candidate sets:
 
-![Definition of the candidate sets](multivariate_te_tau.png)
+![Definition of the candidate sets](images/multivariate_te_tau.png)

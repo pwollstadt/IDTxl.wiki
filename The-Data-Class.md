@@ -4,6 +4,7 @@ IDTxl uses its own class to handle data.
 
 ```python
 from idtxl.data import Data
+import numpy as np
 ```
 
 The Data class holds up to 3D data, where one dimension represents processes, one dimension represents samples, and one dimension represents replications. For example, in a neuroscience setting, processes would correspond to EEG channels, samples to time steps, and replications to trials (repetitions of the same experiment).
@@ -34,6 +35,16 @@ Example: 1D numpy array
 # 1000 samples
 mydata = np.arange(1000)
 dat = Data(mydata, dim_order='s')
+```
+
+Example: [pandas](https://pandas.pydata.org/) data frame
+```python
+import pandas as pd
+df = pd.DataFrame(
+    {'col1': np.random.rand(100), 'col2': np.random.rand(100)})
+data = Data(df, dim_order='sp')
+# Adding data with properties: 2 processes, 100 samples, 1 replications
+# overwriting existing data
 ```
 
 IDTxl also provides the functionality to [generate synthetic test data](Synthetic-Test-Data).

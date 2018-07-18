@@ -5,7 +5,7 @@ results = network_analysis.analyse_network(settings=settings,
                                            data=data)
 ```
 
-The algorithm will loop over all processes in the network and first analyse each of them separately as a target. The results will finally be combined in the [Results Dictionary](Results-Dictionary). By default, an FDR correction will be performed when combining the results from different targets ([Benjamini, 1995, J Royal Stat  Soc B, 57(1)](http://www.math.tau.ac.il/~ybenja/MyPapers/benjamini_hochberg1995.pdf)). In order to skip the FDR correction, refer to the tutorial on [Statistical Significance Tests](Statistical-Significance-Tests).
+The algorithm will loop over all processes in the network and first analyse each of them separately as a target. The results will finally be combined in a [Results object](The-Results-Class). By default, an FDR correction will be performed when combining the results from different targets ([Benjamini, 1995, J Royal Stat  Soc B, 57(1)](http://www.math.tau.ac.il/~ybenja/MyPapers/benjamini_hochberg1995.pdf)). In order to skip the FDR correction, refer to the tutorial on [Statistical Significance Tests](Statistical-Significance-Tests).
 
 ## Restricting the target set
 

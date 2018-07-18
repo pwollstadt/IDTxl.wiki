@@ -12,8 +12,6 @@ All results classes offer dot-notation to access dictionary entries, e.g.,
 >>> result.settings.kraskov_k
 ```
 
-Results classes that handle networks (e.g., `ResultsNetworkInference()`) provide functionality to export networks as `networkx` graph objects. The networkx package in turn allows to export these objects to a variety of graph visualisation tools (see for example [here](https://networkx.github.io/documentation/networkx-1.10/reference/drawing.html)).
-
 Jump to section:
 - [`ResultsNetworkInference()`](https://github.com/pwollstadt/IDTxl/wiki/The-Results-Class#resultsnetworkinference)
 - [`ResultsNetworkComparison()`](https://github.com/pwollstadt/IDTxl/wiki/The-Results-Class#resultsnetworkcomparison)
@@ -26,7 +24,7 @@ Instances of `Results()` objects can be pickled:
 
 ```python
 import pickle
-from idtxl.results import Results()
+from idtxl.results import Results
 results = Results(n_nodes=5, n_realisations=1000, normalised=True)
 pickle.dump(results, open('results.p', 'wb'))
 results = pickle.load(open('results.p', 'rb'))
@@ -40,7 +38,7 @@ from idtxl.multivariate_te import MultivariateTE
 from idtxl.data import Data
 
 data = Data()  # initialise an empty data object
-data.generate_mute_data(n_samples=500, n_replications=10)
+data.generate_mute_data(n_samples=500, n_replications=3)
 settings = {
         'cmi_estimator':  'JidtKraskovCMI',
         'n_perm_max_stat': 200,
@@ -67,8 +65,7 @@ In [1]: results.print_edge_list(weights='max_te_lag', fdr=False)
 ```
 
 The parameter `fdr` returns FDR-corrected results. FDR-correction controls the
-false discovery rate over all analyzed targets. See the wiki page
-on [Statistics](https://github.com/pwollstadt/IDTxl/wiki/Statistics) and the
+false discovery rate over all analyzed targets. See the Wiki's [theoretical introduction](Theoretical-Introduction) and the
 paper by [Benjamini et al. (1995)](http://www.math.tau.ac.il/~ybenja/MyPapers/benjamini_hochberg1995.pdf) for details.
 
 Alternatively, `get_adjacency_matrix()` returns the weighted adjacency matrix of
@@ -107,28 +104,9 @@ Out[3]:
  'omnibus_te': 0.5097320256669797,  # the joint information transfer from all source variables into the target
  'current_value': (1, 5),  # current_value: (process index, absolute samples)
  'omnibus_sign': True,  # significance of omnibus TE
- 'omnibus_pval': 0.005}  # omnibus p-value
+ 'omnibus_pval': 0.005,
+ 'te': array([ 0.59638851])}}  # single link TE: 0 > 1
 ```
-
-The results object offers functionality to export the inferred graph as a
-`networkx` directed graph object, `DiGraph`:
-
-```python
-In [1]: G = results.export_networkx_graph(weights='max_te_lag', fdr=False)
-In [2]: G  # graph of the whole network
-Out[2]: <networkx.classes.digraph.DiGraph at 0x7f65400b7be0>
-
-In [3] G_sources = results.export_networkx_source_graph(target=0)
-In [4]: G_sources  # graph of single source variables for target 0
-Out[4]: <networkx.classes.digraph.DiGraph at 0x7f652f336588>
-```
-
-or to export networks to the [BrainNet Viewer](http://www.nitrc.org/projects/bnv/) Matlab toolbox:
-
-```python
-In [5]: results.export_brain_net_viewer(mni_coordinates, file_name, weights, fdr=False)
-```
-The function writes two text files, `[file_name].edge` and `[file_name].node`, to disk, which can be read by BrainNet Viewer.
 
 Further, the object `results` has the following attributes:
 
@@ -159,7 +137,7 @@ Out[2]:
  'verbose': True,
  'fdr_correction': True,
  'n_perm_max_seq': 200,
- 'lag': 0,
+ 'lag_mi': 0,
  'alpha_omnibus': 0.05,
  'normalise': 'false',
  'theiler_t': '0',
@@ -256,21 +234,6 @@ Out[3]:
  'sources': array([0])}
 ```
 
-The object offers functionality to export network comparison results as a `networkx` directed graph object, `DiGraph`:
-
-```python
-In [2]: G = results.export_networkx_graph(weights='comparison')
-In [3]: G  # graph of the union network
-Out[3]: <networkx.classes.digraph.DiGraph at 0x7f65400b7be0>
-```
-
-or to export networks to the [BrainNet Viewer](http://www.nitrc.org/projects/bnv/) Matlab toolbox:
-
-```python
-In [8]: results.export_brain_net_viewer(mni_coordinates, file_name, weights)
-```
-The function writes two text files, `[file_name].edge` and `[file_name].node`, to disk, which can be read by BrainNet Viewer.
-
 Further, the object `results` has the following attributes:
 
 ```python
@@ -329,7 +292,7 @@ from idtxl.data import Data
 from idtxl.active_information_storage import ActiveInformationStorage
 
 data = Data()
-data.generate_mute_data(100, 5)
+data.generate_mute_data(n_samples=500, n_replications=3)
 settings = {
     'cmi_estimator': 'JidtKraskovCMI',
     'n_perm_max_stat': 200,
@@ -364,8 +327,7 @@ Out[2]:
 ```
 
 The parameter `fdr` returns FDR-corrected results. FDR-correction controls the
-false discovery rate over all analyzed targets. See the wiki page
-on [Statistics](https://github.com/pwollstadt/IDTxl/wiki/Statistics) and the
+false discovery rate over all analyzed targets. See the Wiki's [theoretical introduction](Theoretical-Introduction) and the
 paper by [Benjamini et al. (1995)](http://www.math.tau.ac.il/~ybenja/MyPapers/benjamini_hochberg1995.pdf) for details.
 
 Additionally, the object `results` has the following attributes:
@@ -399,7 +361,7 @@ Out[2]:
  'fdr_constant': 2,  # constant used for FDR correction
  'fdr_correction': True,  # perform FDR correction over processes
  'kraskov_k': '4',  # number of nearest neighbours used by the Kraskov-estimator
- 'lag': 0,
+ 'lag_mi': 0,
  'local_values': False,  # return local AIS values
  'max_lag': 5,  # maximum lag when looking for past variables
  'n_perm_max_stat': 200,  # no. permutations for maximum statistics
@@ -438,10 +400,10 @@ settings = {
     'alph_s1': alph,
     'alph_s2': alph,
     'alph_t': alph,
-    'pid_estimator': 'TartuPID'}
+    'pid_estimator': 'TartuPID',
+    'lags_pid': [[1, 1], [3, 2], [0, 0]]}
 targets = [0, 1, 2]
 sources = [[1, 2], [0, 2], [0, 1]]
-lags = [[1, 1], [3, 2], [0, 0]]
 pid_analysis = PartialInformationDecomposition()
 results = pid_analysis.analyse_network(settings, data, targets, sources)
 ```
@@ -490,7 +452,7 @@ Out[2]:
  'pid_estimator': 'TartuPID',  # PID estimator used
  'cone_solver': 'ECOS',  # cone-solver used by the Tartu-estimator
  'ecos_solver_args': {},  # additional arguments passed to cone solver
- 'lags': array([1, 1]),  # lags between sources and target
+ 'lags_pid': array([1, 1]),  # lags between sources and target
  'verbose': True}  # console output
 ```
 
