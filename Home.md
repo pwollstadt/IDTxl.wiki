@@ -26,14 +26,15 @@ You can test your installation of IDTxl and run your first Information Network I
 # Import classes
 from idtxl.multivariate_te import MultivariateTE
 from idtxl.data import Data
-from idtxl.visualise_graph import print_res_to_console, plot_network
+from idtxl.visualise_graph import plot_network
+import matplotlib.pyplot as plt
 
 # a) Generate test data
 data = Data()
 data.generate_mute_data(n_samples=1000, n_replications=5)
 
 # b) Initialise analysis object and define settings
-network_analysis = MultivariateTE() 
+network_analysis = MultivariateTE()
 settings = {'cmi_estimator': 'JidtGaussianCMI',
             'max_lag_sources': 5,
             'min_lag_sources': 1}
@@ -42,9 +43,9 @@ settings = {'cmi_estimator': 'JidtGaussianCMI',
 results = network_analysis.analyse_network(settings=settings, data=data)
 
 # d) Plot inferred network to console and via matplotlib
-print_res_to_console(data=data, res=results)
-plot_network(res=results, n_nodes=data.n_processes)
-
+results.print_edge_list(weights='max_te_lag', fdr=False)
+plot_network(results=results, weights='max_te_lag', fdr=False)
+plt.show()
 ```
 
 In order to run a meaningful analysis on your dataset, make sure you understand the key theoretical concepts underlying IDTxl algorithms.
@@ -70,59 +71,83 @@ If you are looking for a full and detailed picture of the theoretical background
 ## Tutorials
 
 * Algorithms for network inference
-    * Multivariate Transfer Entropy / Granger causality
+    * Demo scripts
+        * [Multivariate Transfer Entropy / Granger causality](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_multivariate_te.py)
+        * [Bivariate TE / Granger causality](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_bivariate_te.py)
+        * [Multivariate mutual information](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_multivariate_mi.py)
+        * [Bivariate mutual information](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_bivariate_mi.py)
+    * Details
         1) Import data
             * [The Data Class](The-Data-Class)
         2) Define analysis settings
-            * [CMI Estimators](CMI-Estimators)
-            * [Source and Target Lags](Source-and-Target-Lags)
-            * [Statistical Significance Tests](Statistical-Significance-Tests)
+            * [CMI estimators](CMI-Estimators)
+            * [Source and target lags](Source-and-Target-Lags)
+            * [Statistical significance tests](Statistical-Significance-Tests)
             * [Conditioning on specific variables](Conditioning-on-Specific-Variables)
         3) Run analysis
-            * [Single Target analysis](Single-Target-analysis)
-            * [Whole Network analysis](Whole-Network-Analysis)
-            * [Results Dictionary](Results-Dictionary)
-        4) Plot inferred network
-            * networkx interface
-
-    * Bivariate TE / Granger causality
+            * [Single target analysis](Single-Target-analysis)
+            * [Whole network analysis](Whole-Network-Analysis)
+            * [The Results class](The-Results-Class#resultsnetworkinference)
+        4) Plot and export inferred network
+            * [Plot inferred networks](Visualise-Network)
+            * Export results as [networkx graph object](Export-networkx-Graph) or as input to [Brain Net Viewer](Export-Brain-Net-Viewer)
 
 * Algorithms for node dynamics
-    * Active Information Storage
-    * Entropy
+    * Demo scripts
+        * [Active Information Storage](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_active_information_storage.py)
+        * [Partial Information Decomposition](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_partial_information_decomposition.py)
+    * Details: Active Information Storage
+        1) Import data
+            * [The Data class](The-Data-Class)
+        2) Define analysis settings
+            * [CMI estimators](CMI-Estimators)
+            * [Maximum lag](Maximum-Lag)
+            * [Statistical significance tests](Statistical-Significance-Tests)
+        3) Run analysis
+            * [Single process analysis](Single-Process-analysis)
+            * [Whole network analysis](Whole-Network-Analysis-(AIS))
+            * [The Results Class](The-Results-Class#resultssingleprocessanalysis)
+    * Details: Partial Information Decomposition
+        1) Import data
+            * [The Data class](The-Data-Class)
+        2) Define analysis settings
+            * [Lags](Lags-PID)
+            * [PID estimators](PID-Estimators)
+        3) Run analysis
+            * [Single target analysis](Single-Target-analysis-(PID))
+            * [Whole network analysis](Whole-Network-Analysis-(PID))
+            * [The Results Class](The-Results-Class#resultspartialinformationdecomposition)
 
 * Core estimators
-    * [General usage](https://github.com/pwollstadt/IDTxl/wiki/Usage-of-core-estimators)
+    * [General usage](Usage-of-core-estimators)
 
 * Input/Output
-    * MATLAB importer
-    * FieldTrip importer
-    * Neo importer
-    * Export networkx graph object
-    * Export to BrainNet viewer
-
-* [Generate Synthetic Test Data](Synthetic-Test-Data)
-    * Coupled Autoregressive processes
-    * MuTE network
-    * Coupled Logistic maps
+    * [MATLAB importer](Matlab-Importer)
+    * [FieldTrip importer](FieldTrip-Importer)
+    * [Export networkx graph object](Export-networkx-graph)
+    * [Export to BrainNet viewer](Export-Brain-Net-Viewer)
+    * [Visualise inferred networks](Visualise-Network)
+    * [Generate Synthetic Test Data](Synthetic-Test-Data)
+        * MuTE network
+        * Coupled Autoregressive processes
+        * Coupled Logistic maps
 
 ## Documentation
 
-Refer to the [Documentation](http://pwollstadt.github.io/IDTxl/) for class structure, methods and parameters.
+Refer to the [Documentation](http://pwollstadt.github.io/IDTxl/) for class
+structure, methods and parameters.
 
 
+## Developer's section
 
-
-Developer's section
--------------------
-
-* [Testing](https://github.com/pwollstadt/IDTxl/wiki/Testing)
-* [Package IDTXL](https://github.com/pwollstadt/IDTxl/wiki/IDTxl-Packaging)
-* [Adding a new estimator to IDTxl](https://github.com/pwollstadt/IDTxl/wiki/Adding-a-new-estimator-to-IDTxl)
-* Generate UML structure
-* List of variable names
+* [Contributing to IDTxl](Contributing-to-IDTxl)
+* Install IDTxl in [editable mode](Editable-installation)
+* [Testing](Testing)
+* [Adding a new estimator to IDTxl](Adding-a-new-estimator-to-IDTxl)
+<!-- [List of variable names](Variable-names-used-in-IDTxl) [TODO] -->
+* [How to auto-generate class diagrams](Auto-generate-class-diagrams-for-IDTxl)
+<!-- * [How to write and auto-generate documentation with Sphinx](Documentation-and-Sphinx) [TODO] -->
 
 Misc
 ----
-
 * [Setting up virtual environments on Ubuntu 14.04](https://github.com/pwollstadt/IDTxl/wiki/Virtual-environments-on-Ubuntu-14.04)
