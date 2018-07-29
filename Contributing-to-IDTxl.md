@@ -1,4 +1,4 @@
-We are happy about any feedback on IDTxl. If you would like to contribute,
+Any feedback on IDTxl is very much appreciated. If you would like to contribute,
 please open an issue or send a pull request with your feature or improvement.
 Have a look at the subsections in the developer's section in the Wiki for
 further details.
