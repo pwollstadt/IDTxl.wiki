@@ -10,7 +10,8 @@ We try to stick to our variable naming conventions to produce consistent code.
 
 **Measures**
 
------------------
+|Var. name | Explanation |
+|----------|-------------|
 | ent | entropy |
 | mi | mutual information |
 | cmi | conditional mutual information |
@@ -25,21 +26,38 @@ We try to stick to our variable naming conventions to produce consistent code.
 
 **Variable Types**
 
-| variable | a random variable with realisations
-| process | generic name for a series of variables with realisations over time
-| sample | single realisation of a variable
-| source(_set)
-| target
-| current_value
-| past/history
-| conditional | variable to be conditioned on (e.g. in CMI estimation)
+|Var. name | Explanation |
+|----------|-------------|
+| variable | generic random variable (RV) |
+| realisations | realisations of a single RV in space or time |
+| sample | single realisation of a variable |
+| process | indexed series of variables (e.g., indexed by timestamps) |
+| replication | copy (e.g., physical or in time) of a process |
+| source(_set) | process(es) that have information about another process |
+| target | process that receives information from a single or multiple sources |
+| current_value | current sample in time in the target process that is predicted from the sources' past |
+| past/history | past variables in source and target (relative to the current value) |
+| conditional | variable to be conditioned on (e.g. in CMI estimation) |
 
+**Estimator Names**
 
+Estimator class names are composed of the backend/compute platform, estimator type, and measure estimated, e.g. `JidtKraskovCMI`.
 
+| Name | Estimator type |
+|----------|-------------| 
+| kraskov | Kraskov estimator |
+| kl | Kozachenko-Leonenko estimator |
+| gaussian | Gaussian estimator |
+| kernel | Kernel estimator |
 
+**Algorithm**
 
-single realisation of a variable in time
-ordered series of realisations of some variable (e.g. a time series) that is investigated as source of information for a second, target variable (e.g. in TE estimation); may be a set of vectors
-ordered series of realisations of some variable (e.g. a time series) that is investigated as target variable in TE estima- tion or other directed measures present sample to be predicted by past states/values (e.g. in AIS or TE estimation)
-past values with respect to the current value/present of a time series (e.g. in TE or AIS estimation for time series)
-
+|Var. name | Explanation |
+|----------|-------------|
+| idx_*(_set)| index (or set of indices) of single variable |
+| candidate(_set)| potential variable(s) for (non-)uniform embedding |
+| selected_vars_*| candidate variables currently included in the conditioning set, * may be either 'full', 'sources', or 'target' to indicate all variables and sub-sets of variables coming from source or target processes respectively |
+| max_lag| maximum lag for variables entering the candidate set |
+| min_lag| minimum lag for variables entering the candidate set |
+| theiler_k| n.o. samples to be excluded in neighbour searches, Theiler correction |
+| kraskov_k| n.o. nearest neighbours for the Kraskov estimator |
