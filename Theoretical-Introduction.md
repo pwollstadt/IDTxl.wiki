@@ -67,7 +67,7 @@ The maximum statistic is used to test the information contribution of a candidat
 
 Assume we have picked the candidate variable _c*_ (from the set of candidates **C**) which provides the maximum information contribution to the target, _i.e._, _I(c* ; Y<sub>n</sub> | **Z**)_. The following algorithm is used to test _I(c* ; Y<sub>n</sub> | **Z**)_ for statistical significance:
 1. for each _c ∈ **C**_, generate a surrogate time-series _c'_ and calculate _I(c' ; Y<sub>n</sub> |**Z**)_
-2. pick (c')* that _maximises_ _I(c' ; Y<sub>n</sub> |**Z**)_ among all the surrogate time-series
+2. pick the maximum surrogate value _I(c' ; Y<sub>n</sub> |**Z**)_ among all surrogate estimates
 3. repeat steps 1 and 2 a sufficient<sup>3</sup> number of times to obtain a distribution of maximum surrogate values
 4. calculate a p-value for _c*_ as the fraction of surrogate values larger than _I(c* ; Y<sub>n</sub> | **Z**)_ and compare against the critical alpha-level.
 
@@ -78,8 +78,8 @@ Note that surrogate distributions can be derived analytically for Gaussian estim
 The minimum statistic is used to prune the set of selected source candidates, _**Z**<sub>X</sub>_, after the inclusion of the candidates has terminated. The pruning step removes the selected variables that have become redundant in the context of the final set _**Z**_. The minimum statistic works similarly to the maximum statistic:
 
 Assume we have picked the selected variable _z*_ from _**Z**<sub>X</sub>_ that has minimum information contribution _I(z* ; Y<sub>n</sub> | **Z**\\z*)_. The following algorithm is used to test if _I(z* ; Y<sub>n</sub> | **Z**\\z*)_ is still significant in the context of **Z**:
-1. for each _z ∈ **Z**<sub>X</sub>\\z*_, generate a surrogate time-series _z'_ and calculate _I(z' ; Y<sub>n</sub> |**Z**)_
-2. pick (z')* that _minimises_ _I(z' ; Y<sub>n</sub> |**Z**)_ among all the surrogate time-series
+1. for each _z ∈ **Z**<sub>X</sub>_, generate a surrogate time-series _z'_ and calculate _I(z' ; Y<sub>n</sub> |**Z**\z*)_
+2. pick the minimum estimate _I(z' ; Y<sub>n</sub> |**Z**\z*)_ among all surrogate estimates
 3. repeat steps 1 and 2 a sufficient number of times to obtain a distribution of minimum surrogate values
 4. calculate a p-value for _z*_ as the fraction of surrogate values that is larger than _I(z* ; Y<sub>n</sub> | **Z**\\z*)_ and compare against the critical alpha-level.
 
