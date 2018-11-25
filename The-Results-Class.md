@@ -68,17 +68,23 @@ The parameter `fdr` returns FDR-corrected results. FDR-correction controls the
 false discovery rate over all analyzed targets. See the Wiki's [theoretical introduction](Theoretical-Introduction) and the
 paper by [Benjamini et al. (1995)](http://www.math.tau.ac.il/~ybenja/MyPapers/benjamini_hochberg1995.pdf) for details.
 
-Alternatively, `get_adjacency_matrix()` returns the weighted adjacency matrix of
-the inferred network:
+Alternatively, `get_adjacency_matrix()` returns an instance of `AdjacencyMatrix()`
+containing the weighted adjacency matrix of the inferred network:
 
 ```python
-In [2]: results.get_adjacency_matrix(weights='max_te_lag', fdr=False)
-Out[2]:
-array([[0, 2, 3, 0, 0],
-       [0, 0, 0, 0, 0],
-       [0, 0, 0, 0, 0],
-       [0, 0, 0, 0, 0],
-       [0, 0, 0, 0, 0]])
+In [2]: adj_matrix = results.get_adjacency_matrix(weights='max_te_lag', fdr=False)
+In [3]: adj_matrix.print_matrx()
+Out[3]:
+[[False,  True,  True, False, False],
+ [False, False, False, False, False],
+ [False, False, False, False, False],
+ [False, False, False, False, False],
+ [False, False, False, False, False]]
+[[0, 2, 3, 0, 0],
+ [0, 0, 0, 0, 0],
+ [0, 0, 0, 0, 0],
+ [0, 0, 0, 0, 0],
+ [0, 0, 0, 0, 0]]
 ```
 
 Sources and delays inferred for individual targets can be accessed as numpy arrays:
@@ -209,18 +215,24 @@ In [1]: results.print_edge_list(weights='diff_abs')
         0 -> 2, diff_abs: 0.2662496552329512
 ```
 
-Alternatively, `get_adjacency_matrix()` returns the weighted adjacency matrix of
-the inferred network (`weights='comparison'` returns `True` for links with
-significant differences in information transfer):
+Alternatively, `get_adjacency_matrix()` returns an instance of `AdjacencyMatrix()`
+containing the weighted adjacency matrix of the inferred network (`weights='comparison'`
+returns `True` for links with significant differences in information transfer):
 
 ```python
-In [2]: results.get_adjacency_matrix(weights='comparison')
-Out[2]:
-array([[False,  True,  True, False, False],
-       [False, False, False, False, False],
-       [False, False, False, False, False],
-       [False, False, False, False, False],
-       [False, False, False, False, False]], dtype=bool)
+In [2]: adj_matrix = results.get_adjacency_matrix(weights='comparison')
+In [3]: adj_matrix.print_matrix()
+Out[3]:
+[[False,  True,  True, False, False],
+ [False, False, False, False, False],
+ [False, False, False, False, False],
+ [False, False, False, False, False],
+ [False, False, False, False, False]]
+[[False,  True,  True, False, False],
+ [False, False, False, False, False],
+ [False, False, False, False, False],
+ [False, False, False, False, False],
+ [False, False, False, False, False]]
 ```
 
 Detailed results for the comparison of individual targets can be accessed as
