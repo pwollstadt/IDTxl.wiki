@@ -15,7 +15,7 @@ We try to stick to our variable naming conventions to produce consistent code.
 | ent | entropy |
 | mi | mutual information |
 | cmi | conditional mutual information |
-| multi | multiinformation |
+| multi | multiinformation (not yet implemented) |
 | lais | local active information storage |
 | ais | active information storage |
 | lte | local transfer entropy |
