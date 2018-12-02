@@ -57,6 +57,9 @@ The greedy algorithm operates in five steps:
 
 Finally, the mTE between a single source _X<sub>i</sub>_ and target _Y_ can be computed from the inferred non-uniform embedding **Z**: collect from **Z** all of _X<sub>i</sub>_'s selected past variables, __X<sub>i</sub>__, and calculate the mTE as _I(**X<sub>i</sub>** ; Y<sub>n</sub> | **Z**\\**X<sub>i</sub>**)_. Note that time lag between  _X<sub>i</sub>_'s selected past variables and the current value at time _n_ indicates the information-transfer delay ([Wibral, 2013, PLOS 8(2)](https://www.ncbi.nlm.nih.gov/pubmed/23468850)). The delay can be estimated as the lag of the past variable which provides the maximum individual information contribution (the maximum contribution is indicated either by the maximum raw TE estimate or by the minimum p-value over all variables from that source).
 
+Note further that the proposed approach to multivariate TE estimation is sometimes also
+termed _conditional_ transfer entropy [Bossomaier, 2016](https://www.springer.com/de/book/9783319432212)).
+
 Repeat the greedy algorithm for each node in the network.
 
 ## Statistical tests used in the mTE algorithm
@@ -118,7 +121,7 @@ As an example of mTE estimation, consider the following toy network, where nodes
 
 Let _Y_ be the current target of interest. Nodes highlighted in blue represent the set of _relevant_ sources **Z**_={_X<sub>1</sub>_, _X<sub>3</sub>_, _X<sub>4</sub>_}_, _i.e._ the sources that contribute to the target's current value _Y<sub>n</sub>_.
 
-Estimating the mTE into the target _Y_ requires inferring the set **Z** containing the relevant sources (or parents) of _Y_. Once **Z** is inferred, we can compute the mTE from a single process into the target as a conditional transfer entropy, which accounts for the potential effects of the remaining relevant sources. Formally, the mTE from a single source (e.g., _X<sub>3</sub>_) into _Y_ is defined as the TE from _X<sub>3</sub>_ to _Y_, conditioned on **Z** and excluding _X<sub>3</sub>_: 
+Estimating the mTE into the target _Y_ requires inferring the set **Z** containing the relevant sources (or parents) of _Y_. Once **Z** is inferred, we can compute the mTE from a single process into the target as a conditional transfer entropy, which accounts for the potential effects of the remaining relevant sources. Formally, the mTE from a single source (e.g., _X<sub>3</sub>_) into _Y_ is defined as the TE from _X<sub>3</sub>_ to _Y_, conditioned on **Z** and excluding _X<sub>3</sub>_:
 
 ![Example network _mTE_ estimation](images/multivariate_te_network.png)
 
