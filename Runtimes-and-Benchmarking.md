@@ -23,7 +23,7 @@ faster run times in practice.
 
 For example, for network inference using the CPU and GPU KSG-implementation, we
 obtain the following runtimes for a single target on one computing node (_S=200_
-surrogates, indegree of _d=3_, coupled logistic map dynamics, [Novelli, Wollstadt, et al., CNS (2018)](https://abstracts.g-node.org/abstracts/9a0b5b62-0654-4ef0-9cf0-93b7f2a3872a)):
+surrogates, indegree of _d=3_, coupled logistic map dynamics, ([Novelli, CNS, 2018](http://lizier.me/joseph/conferences/201807-CNS2018-ITW/#novelliwollstadt))):
 
 | _P_ | _N_ | Runtime in hours (CPU) | Runtime in hours (GPU) |
 | :-: | :-: | ----------------------: | ----------------------: |
@@ -45,12 +45,7 @@ all targets can be analyzed in parallel.
 
 
 <!-- CNS abstract:
-IDTxl - The Information Dynamics Toolkit xl: a Python package for the
-efficient analysis of multivariate information dynamics in networks
-Patricia Wollstadt, Joseph Troy Lizier, Raul Vicente, Conor Finn, Mario
-Martinez Zarzeula, Michael Lindner, Pedro Martínez Mediano, Leonardo Novelli,
-Michael Wibral
-https://abstracts.g-node.org/abstracts/9a0b5b62-0654-4ef0-9cf0-93b7f2a3872a
+http://lizier.me/joseph/conferences/201807-CNS2018-ITW/#novelliwollstadt
 -->
 
 <!-- ## Benchmarking on different Hardware
