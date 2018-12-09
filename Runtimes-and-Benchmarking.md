@@ -1,7 +1,7 @@
 
 ## Theoretical and practical runtimes
 
-The number of TE calculations scales with _O(P^2 d S)_ where _P_ is the number
+The number of TE calculations scales with _O(P<sup>2</sup> d S)_ where _P_ is the number
 of processes, _d_ the average in-degree that is eventually inferred, and _S_
 the number of surrogate calculations, assuming that d is independent of network
 size _P_. Note that in the worst case of a fully connected network, _d=P_, which
@@ -17,7 +17,7 @@ for the KSG estimator and _O(N)_ for the Gaussian estimator (_N_ is number of ti
 - For __GPU estimators__ we parallelise over targets and surrogates. For a single target we have
 _O(P d)_ TE calculations including surrogates, assuming that all surrogates for
 a source fit into the GPU's main memory and can be processed
-in parallel. Each calculation on the GPU takes _O(N^2)_ time. Note that we additionally
+in parallel. Each calculation on the GPU takes _O(N<sup>2</sup>)_ time. Note that we additionally
 parallelise over points _N_ depending on available memory, which leads to
 faster run times in practice.
 
