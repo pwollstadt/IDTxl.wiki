@@ -1,21 +1,16 @@
 
 ## Theoretical and practical runtimes
 
-The number of TE calculations scales with _O(P<sup>2</sup> d S)_ where _P_ is the number
-of processes, _d_ the average in-degree that is eventually inferred, and _S_
-the number of surrogate calculations, assuming that d is independent of network
-size _P_. Note that in the worst case of a fully connected network, _d=P_, which
-leads to cubic runtimes.
+The number of TE calculations scales with _O(P<sup>2</sup> d l S)_ where _P_ is the number of processes, _d_ the average in-degree that is eventually inferred, l the maximum temporal search depth per process, and _S_ the number of surrogate calculations, assuming that d is independent of network size _P_. Note that in the worst case of a fully connected network, _d=P_, which leads to cubic runtimes.
 
-IDTxl's network inference algorithm uses parallelisation to speed up network
-inference (_N_ is number of time series samples):
+IDTxl's network inference algorithm uses parallelisation to speed up network inference (_N_ is number of time series samples):
 
-- For __CPU estimators__ we parallelise over targets, with _O(P d S)_ TE
+- For __CPU estimators__ we parallelise over targets, with _O(P d l S)_ TE
 calculations per target for the KSG estimator and _O(P d)_ TE calculations for
 the Gaussian estimator using analytical surrogates. Each calculation takes _O(K N log N)_
 for the KSG estimator and _O(N)_ for the Gaussian estimator (_N_ is number of time series samples).
 - For __GPU estimators__ we parallelise over targets and surrogates. For a single target we have
-_O(P d)_ TE calculations including surrogates, assuming that all surrogates for
+_O(P d l)_ TE calculations including surrogates, assuming that all surrogates for
 a source fit into the GPU's main memory and can be processed
 in parallel. Each calculation on the GPU takes _O(N<sup>2</sup>)_ time. Note that we additionally
 parallelise over points _N_ depending on available memory, which leads to
