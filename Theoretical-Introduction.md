@@ -127,3 +127,13 @@ Estimating the mTE into the target _Y_ requires inferring the set **Z** containi
 ![Example network _mTE_ estimation](images/multivariate_te_network.png)
 
 In order to infer mTE for each source-target pair in the network, the process of mTE estimation is repeated for each node in the network, i.e., the algorithm iteratively treats each node in the network as the current target and infers its relevant sources in the network.
+
+## Further network inference algorithms implemented in IDTxl
+
+In addition to mTE, IDTxl implements further algorithms for network inference. In the beginning, we assumed a multivariate setting with a single target process, _Y_, and a set of source process, _**X**_. We defined the mTE from a source _**X**<sub>i</sub>_ to _Y_ as the information the past of _**X**<sub>i</sub>_ provides about _Y<sub>n</sub>_, in the context of both _Y_'s past and the past of all  other relevant sources in _**X**_. We used the described greedy approach to build the set, _**Z**_, of relevant past variables. We now additionally define
+
+- **bivariate transfer entropy (bTE)** as the information the past of a single source _X_ provides about about _Y<sub>n</sub>_ in the context of _Y<sub>n</sub>_’s past alone;
+- **bivariate mutual information (bMI)** as the information the past of a single source _X_ provides about about _Y<sub>n</sub>_ without considering _Y<sub>n</sub>_’s past;
+- **multivariate mutual information (mMI)** as the information the past of a single source _**X**<sub>i</sub>_ provides about about _Y<sub>n</sub>_  in the context of all the other relevant sources in _**X**_, without considering _Y<sub>n</sub>_’s past.
+
+IDTxl provides algorithms to estimate these quantitites. The algorithms use the described [greedy strategy](https://github.com/pwollstadt/IDTxl/wiki/Theoretical-Introduction#idtxls-greedy-algorithm-for-mte-estimation) to build a non-uniform embedding from the respective candidates with the goal to maximise the information the set of selected variables, _**Z**_, has about _Y<sub>n</sub>_. The algorithms use the maximum statistic to determine whether a variable provides statistically significant information about _Y<sub>n</sub>_ in the inclusion step. Then the algorithms use the minimum statistic to prune the set of selected variables. The final set Z of selected variables is then tested using the omnibus test and sequential maximum statistics. See also the [documentation](http://pwollstadt.github.io/IDTxl/html/idtxl_network_inference.html) and the [tutorials](https://github.com/pwollstadt/IDTxl/wiki#tutorials) for further details.
