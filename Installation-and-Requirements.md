@@ -1,22 +1,16 @@
 Download or clone the [latest version](https://github.com/pwollstadt/IDTxl) from GitHub, unpack and run (from the folder containing IDTxl's setup.py file)
 
 ```shell
-pip3 install setup.py
+pip install .
 ```
 
 or
 
 ```shell
-pip3 install -e setup.py
+pip install -e .
 ```
 
 for 'editable' mode.
-
-(If for some reason this does not work, go to one directory level above and run:
-```shell
-pip3 install -e IDTxl
-```
-or whatever you called the directory you cloned the code to.
 
 ## Requirements
 
