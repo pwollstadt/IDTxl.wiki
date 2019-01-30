@@ -1,6 +1,4 @@
-
-The [pyreverse](https://www.logilab.org/blogentry/6883) package can be used to auto-generate [UML diagrams](https://github.com/pwollstadt/IDTxl/blob/master/dev/classes_idtxl.svg) from Python code
-(the package is part of the [pylint](https://www.logilab.org/project/pylint) package):
+IDTxl's [`dev`](https://github.com/pwollstadt/IDTxl/tree/master/dev) folder contains [UML class diagrams](https://github.com/pwollstadt/IDTxl/blob/master/dev/classes_idtxl.png) that are automatically generated from the source code using [pyreverse](https://www.logilab.org/blogentry/6883) (part of the [pylint](https://www.logilab.org/project/pylint) package).
 
 By default, pyreverse creates two diagrams, `packages_[packagename].*` and
 `classes_[packagename].*`:
