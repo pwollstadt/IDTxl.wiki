@@ -46,7 +46,7 @@ IDTxl has been tested on the following Ubuntu releases:
 * 14.04 (java)
 * 15.10 (java, opencl)
 * 15.04
-* 16.04 (in progress)
+* 16.04 
 
 Installing the required python packages can be done via Ubuntu's package management program apt-get. It should be as easy as running:
 
