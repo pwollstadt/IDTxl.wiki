@@ -6,7 +6,7 @@ The number of TE calculations scales with _O(P<sup>2</sup> d l S)_ where _P_ is 
 IDTxl's network inference algorithm uses parallelisation to speed up network inference (_N_ is number of time series samples):
 
 - For __CPU estimators__ we parallelise over targets, with _O(P d l S)_ TE
-calculations per target for the KSG estimator and _O(P d)_ TE calculations for
+calculations per target for the KSG estimator and _O(P d l)_ TE calculations for
 the Gaussian estimator using analytical surrogates. Each calculation takes _O(K N log N)_
 for the KSG estimator and _O(N)_ for the Gaussian estimator (_N_ is number of time series samples).
 - For __GPU estimators__ we parallelise over targets and surrogates. For a single target we have
