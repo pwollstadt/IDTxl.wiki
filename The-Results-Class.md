@@ -73,7 +73,7 @@ containing the weighted adjacency matrix of the inferred network:
 
 ```python
 In [2]: adj_matrix = results.get_adjacency_matrix(weights='max_te_lag', fdr=False)
-In [3]: adj_matrix.print_matrx()
+In [3]: adj_matrix.print_matrix()
 Out[3]:
 [[False,  True,  True, False, False],
  [False, False, False, False, False],
