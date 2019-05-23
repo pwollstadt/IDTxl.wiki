@@ -89,6 +89,7 @@ For theoretical run times and some benchmarks, refer to the [Runtimes and Benchm
         3) Run analysis
             * [Single target analysis](Single-Target-analysis)
             * [Whole network analysis](Whole-Network-Analysis)
+            * [Parallel analysis on a computing cluster using PBS](Parallel-Analysis-Using-PBS-Job-Scheduler)
             * [Combine single target results](Combine-Single-Target-Results)
             * [The Results class](The-Results-Class#resultsnetworkinference)
         4) Plot and export inferred network
