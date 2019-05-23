@@ -37,7 +37,7 @@ from subprocess import call
 call(('qsub {0}').format(bash_script_name), shell=True, timeout=None)
 ```
 
-The PBS script will call the python script `analyse_single_target.py` and pass the target id as an argument, which can be used to run the analysis on a single target. This is a template for the python script `analyse_single_target.py`:
+The PBS script will call the python script `analyse_single_target.py` and pass the target number as an argument, which can be used to run the analysis on a single target. This is a template for the python script `analyse_single_target.py`:
 
 ```python
 # analyse_single_target.py
