@@ -1,3 +1,5 @@
+This tutorial is specific to the PBS Job Scheduler but can be used as a template and adapted to work with other job scheduling systems.
+
 Dynamically generate an example PBS script named `parallel_analysis_using_PBS_example.pbs`:
 
 ```python
