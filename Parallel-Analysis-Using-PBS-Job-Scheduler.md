@@ -1,4 +1,4 @@
-Dynamically generate sample PBS script:
+Dynamically generate sample PBS script named 'parallel_analysis_using_PBS_example.pbs':
 
 ```python
 network_size = 10
