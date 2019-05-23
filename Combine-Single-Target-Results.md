@@ -1,4 +1,4 @@
-First, let's load the single target analysis dictionaries using pickle. In this example, the dictionaries `0.pkl, 1.pkl, 2.pkl` will be loaded from `my_directory`:
+First, let's load the single target analysis dictionaries using pickle. In this example, the dictionaries `res.0.pkl, res.1.pkl, res.2.pkl` will be loaded from `my_directory`:
 
 ```python
 import pickle
