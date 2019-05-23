@@ -30,7 +30,7 @@ with open(bash_script_name, 'w', newline='\n') as bash_file:
     bash_file.writelines(bash_lines)
 ```
 
-The job array can be submitted on the cluster using `qsub parallel_analysis_using_PBS_example.pbs` or from a python as follows:
+The job array can be submitted on the cluster using `qsub parallel_analysis_using_PBS_example.pbs` or from python as follows:
 
 ```python
 from subprocess import call
@@ -67,3 +67,5 @@ res = network_analysis.analyse_single_target(settings, dat, target_id)
 path = 'my_directory/res.{}.pkl'.format(str(target_id))
 pickle.dump(res, open(path , 'wb'))
 ```
+
+The single target results can them be combined as shown in the [Combine Single Target](Combine-Single-Target-Results) tutorial.
