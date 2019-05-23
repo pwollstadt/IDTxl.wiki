@@ -1,4 +1,4 @@
-Dynamically generate sample PBS script named 'parallel_analysis_using_PBS_example.pbs':
+Dynamically generate sample PBS script named `parallel_analysis_using_PBS_example.pbs`:
 
 ```python
 network_size = 10
@@ -30,16 +30,18 @@ with open(bash_script_name, 'w', newline='\n') as bash_file:
     bash_file.writelines(bash_lines)
 ```
 
-The job array can be submitted on the cluster using the qsub command or from a python script as follows:
+The job array can be submitted on the cluster using `qsub parallel_analysis_using_PBS_example.pbs` or from a python as follows:
 
 ```python
 from subprocess import call
 call(('qsub {0}').format(bash_script_name), shell=True, timeout=None)
 ```
 
-The PBS script will call the python script 'analyse_single_target.py' and pass the target id as an argument, which can be used to run the analysis on a single target:
+The PBS script will call the python script `analyse_single_target.py` and pass the target id as an argument, which can be used to run the analysis on a single target. This is a template for the python script `analyse_single_target.py`:
 
 ```python
+# analyse_single_target.py
+
 import sys
 from idtxl.multivariate_te import MultivariateTE
 from idtxl.data import Data
@@ -63,6 +65,5 @@ res = network_analysis.analyse_single_target(settings, dat, target_id)
 
 # Save results dictionary using pickle
 path = 'my_directory/res.{}.pkl'.format(str(target_id))
-with open(path, 'wb') as f:
-    pickle.dump(res, f, pickle.HIGHEST_PROTOCOL)
+pickle.dump(res, open(path , 'wb'))
 ```
