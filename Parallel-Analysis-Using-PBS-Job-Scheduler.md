@@ -30,7 +30,7 @@ with open(bash_script_name, 'w', newline='\n') as bash_file:
     bash_file.writelines(bash_lines)
 ```
 
-The job array can be submitted on the cluster using `qsub parallel_analysis_using_PBS_example.pbs` or from python as follows:
+The job array can be submitted on the cluster from the command line interface using `qsub parallel_analysis_using_PBS_example.pbs` or from python as follows:
 
 ```python
 from subprocess import call
