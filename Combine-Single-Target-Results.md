@@ -17,8 +17,7 @@ When combining the results, we can either perform the FDR correction ([Benjamini
 
 ```python
 from idtxl.stats import network_fdr
-alpha_fdr = res_list[0].settings['alpha_fdr']
-res = network_fdr({'alpha_fdr': alpha_fdr}, *res_list)
+res = network_fdr({'alpha_fdr': 0.05}, *res_list)
 ```
 
 Or we can combine them withouth performing the FDR correction:
