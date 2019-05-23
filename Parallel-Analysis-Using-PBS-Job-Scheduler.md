@@ -68,4 +68,4 @@ path = 'my_directory/res.{}.pkl'.format(str(target_id))
 pickle.dump(res, open(path , 'wb'))
 ```
 
-The single target results can them be combined as shown in the [Combine Single Target](Combine-Single-Target-Results) tutorial.
+The single target results can then be combined as shown in the [Combine Single Target](Combine-Single-Target-Results) tutorial.
