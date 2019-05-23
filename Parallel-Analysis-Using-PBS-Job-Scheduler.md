@@ -55,7 +55,7 @@ target_id = int(sys.argv[1])
 # Load time series
 time_series = ...
 
-# Initialise Data object and set dim_order according to your data
+# Initialise Data object and set dim_order to reflect your data
 dat = Data(time_series, dim_order='psr')
 
 # Initialise analysis object and define settings
