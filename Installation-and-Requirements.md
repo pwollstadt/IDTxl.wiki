@@ -12,6 +12,8 @@ pip install -e .
 
 for 'editable' mode.
 
+We recommend the [installation in a conda environment](https://github.com/pwollstadt/IDTxl/wiki/Installation-and-Requirements/_edit#anaconda-installation).
+
 ## Requirements
 
 * python 3.4.3+
@@ -40,6 +42,24 @@ If you want to use the Tartu PID estimator, install:
 
 **Note:** Newer versions of JPype1 will most likely work, they just haven't been tested yet.
 Don't confuse jpype1 (which you'll need for IDTxl) with either jpype, or jpype1-py3. If you installed pyopencl from within an anaconda environment, it may happen that pyopencl doesn't find the OpenCL driver (`pyopencl.cffi_cl.LogicError: clGetPlatformIDs failed: <unknown error -1001>`). In this case, you have to copy the *.icd files from /etc/OpenCL/vendors to [PATH_TO_ANACONDA]/envs/[ENVIRONMENTNAME]/etc/OpenCL/vendors, see [here](https://documen.tician.de/pyopencl/misc.html#using-vendor-supplied-opencl-drivers-linux).
+
+## Anaconda installation
+
+
+A full installation in Anaconda for use with both GPU- and CPU-backends may look like this
+
+```bash
+git clone https://github.com/pwollstadt/IDTxl.git
+conda create --name idtxl python=3 pip matplotlib h5py scipy networkx 
+conda activate idtxl
+conda install -c conda-forge jpype1==0.6.3 # jpype1: 0.6.3-py37h4af77d5_0
+conda install -c conda-forge pyopencl
+ 
+cd IDTxl
+pip install -e .
+python demos/demo_bivariate_mi.py
+```
+
 
 ## Step-by-step installation of Python packages on Ubuntu
 IDTxl has been tested on the following Ubuntu releases:
