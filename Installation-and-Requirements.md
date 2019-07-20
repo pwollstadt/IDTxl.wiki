@@ -12,7 +12,7 @@ pip install -e .
 
 for 'editable' mode.
 
-We recommend the [installation in a conda environment](https://github.com/pwollstadt/IDTxl/wiki/Installation-and-Requirements/_edit#anaconda-installation).
+We recommend the [installation in a conda environment](https://github.com/pwollstadt/IDTxl/wiki/Installation-and-Requirements#anaconda-installation).
 
 ## Requirements
 
