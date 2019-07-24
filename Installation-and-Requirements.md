@@ -71,7 +71,7 @@ IDTxl has been tested on the following Ubuntu releases:
 Installing the required python packages can be done via Ubuntu's package management program apt-get. It should be as easy as running:
 
 ```bash
-sudo apt-get install python3-numpy python3-scipy python3-cffi python3-h5py python3-networkx python3-seaborne
+sudo apt-get install python3-numpy python3-scipy python3-cffi python3-h5py python3-networkx python3-matplotlib
 
 #GPU
 sudo apt-get install python3-pyopencl
