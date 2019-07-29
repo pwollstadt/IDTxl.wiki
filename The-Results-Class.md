@@ -102,8 +102,8 @@ Detailed results for inferred targets can be accessed as dictionaries:
 ```python
 In [3]: results.get_single_target(1, fdr=False)
 Out[3]:
-{'selected_vars_sources': [(0, 2), (0, 1)],  # selected variables in the sources' past
- 'selected_sources_te': array([ 0.31799646,  0.02485651]),  # information transfer from individual source variables into the target
+{'selected_vars_sources': [(0, 2), (0, 1)],  # selected variables in the sources' past (process index, lag)
+ 'selected_sources_te': array([ 0.31799646,  0.02485651]),  # information transfer from individual source variables into the target (same order as 'selected_vars_sources')
  'selected_sources_pval': array([ 0.005,  0.005]),  #  p-values for selected source variables
  'selected_vars_target': [(1, 4), (1, 1), (1, 2), (1, 3)],  # selected variables in the target's past
  'sources_tested': [0, 2, 3, 4],  # sources tested for target 1
@@ -111,7 +111,7 @@ Out[3]:
  'current_value': (1, 5),  # current_value: (process index, absolute samples)
  'omnibus_sign': True,  # significance of omnibus TE
  'omnibus_pval': 0.005,
- 'te': array([ 0.59638851])}}  # single link TE: 0 > 1
+ 'te': array([ 0.59638851])}}  # single link TE: 0 -> 1, i.e. TE: [(0, 2), (0, 1)] -> 1
 ```
 
 Further, the object `results` has the following attributes:
