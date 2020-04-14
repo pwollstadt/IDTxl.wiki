@@ -40,6 +40,9 @@ If you want to use the Tartu PID estimator, install:
 * ecos
 * the platform has to support `numpy.float128`
 
+If you want to use the Goettingen, shared-exclusion PID estimator, install:
+* PrettyTable
+
 **Note:** Newer versions of JPype1 will most likely work, they just haven't been tested yet.
 Don't confuse jpype1 (which you'll need for IDTxl) with either jpype, or jpype1-py3. If you installed pyopencl from within an anaconda environment, it may happen that pyopencl doesn't find the OpenCL driver (`pyopencl.cffi_cl.LogicError: clGetPlatformIDs failed: <unknown error -1001>`). In this case, you have to copy the *.icd files from /etc/OpenCL/vendors to [PATH_TO_ANACONDA]/envs/[ENVIRONMENTNAME]/etc/OpenCL/vendors, see [here](https://documen.tician.de/pyopencl/misc.html#using-vendor-supplied-opencl-drivers-linux).
 
@@ -50,11 +53,11 @@ A full installation in Anaconda for use with both GPU- and CPU-backends may look
 
 ```bash
 git clone https://github.com/pwollstadt/IDTxl.git
-conda create --name idtxl python=3 pip matplotlib h5py scipy networkx 
+conda create --name idtxl python=3 pip matplotlib h5py scipy networkx
 conda activate idtxl
-conda install -c conda-forge jpype1==0.6.3 # jpype1: 0.6.3-py37h4af77d5_0
+conda install -c conda-forge jpype1
 conda install -c conda-forge pyopencl
- 
+
 cd IDTxl
 pip install -e .
 python demos/demo_bivariate_mi.py
@@ -66,7 +69,7 @@ IDTxl has been tested on the following Ubuntu releases:
 * 14.04 (java)
 * 15.10 (java, opencl)
 * 15.04
-* 16.04 
+* 16.04
 
 Installing the required python packages can be done via Ubuntu's package management program apt-get. It should be as easy as running:
 
@@ -84,4 +87,8 @@ sudo apt-get install python3-jpype1 #if it fails, try sudo pip3 install jpype1
 
 ## Windows users
 
-good luck! :)
+Good luck! :)
+
+(However, [installation in a conda
+environment](https://github.com/pwollstadt/IDTxl/wiki/Installation-and-Requirements#anaconda-installation)
+works under Windows in most cases!)
