@@ -29,7 +29,10 @@ The candidate set of past variables **C** is defined by the user by providing th
 
 The minimum lag for the target is always set to 1 sample to ensure self-prediction optimality ([Wibral, 2013, PLOS 8(2)](https://www.ncbi.nlm.nih.gov/pubmed/23468850)).
 
-Note that IDTxl requires no further parameters beyond the max lags and the parameters for statistical testing (estimator type, number of permutations, and critical alpha level). Statistical significance provides an adaptive stopping criterion for parents selection. Statistical testing of the estimated conditional mutual information is necessary to assess whether the estimated value is significantly different from zero: non-zero estimates may occur for independent variables due to the finite number of samples and the estimator bias (see also [Vicente, 2011, J. Comp. Neurosci., 20(1)]() and [Kraskov, 2004, Phys. Rev. E 69(6)]()).
+Note that IDTxl requires no further parameters beyond the max lags and the parameters for statistical testing (estimator type, number of permutations, and critical alpha level). Statistical significance provides an adaptive stopping criterion for parents selection. Statistical testing of the estimated conditional mutual information is necessary to assess whether the estimated value is significantly different from zero: non-zero estimates may occur for independent variables due to the finite number of samples and the estimator bias (see also [Vicente, 2011, J. Comp. Neurosci., 20(1)]() and [Kraskov, 2004, Phys. Rev. E 69(6)](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.69.066138)).
+
+Currently, for estimating (conditional) mutual information information from continuous data a Gaussian as well as the Kraskov-Stögbaur-Grassberger estimator [Kraskov, 2004, Phys. Rev. E 69(6)](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.69.066138) are implemented. For discrete data, a plug-in estimator is used (e.g., [Hlavackova-Schindler, 2007, Phys. Report, 441](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.183.1617&rep=rep1&type=pdf)).
+See the tutorial page [CMI estimators](CMI-Estimators) for further details on available estimators.
 
 An example of a possible embedding **Z** returned by the algorithm is shown in the figure below (filled rectangles indicate selected variables):
 
@@ -61,7 +64,7 @@ Repeat the greedy algorithm for each node in the network. For theoretical and
 some practical runtimes, see the [Runtimes and Benchmarking](Runtimes-and-Benchmarking) page.
 
 Note further that the proposed approach to multivariate TE estimation is sometimes also
-termed _conditional_ transfer entropy [Bossomaier, 2016](https://www.springer.com/de/book/9783319432212)).
+termed _conditional_ transfer entropy [Bossomaier, 2016](https://www.springer.com/de/book/9783319432212).
 
 ## Statistical tests used in the mTE algorithm
 
