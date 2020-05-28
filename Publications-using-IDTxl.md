@@ -2,12 +2,20 @@ If you want to cite IDTxl in your publication, please use
 
 > P. Wollstadt, J. T. Lizier, R. Vicente, C. Finn, M. Martinez-Zarzuela, P. Mediano, L. Novelli, M. Wibral (2018). _IDTxl: The Information Dynamics Toolkit xl: a Python package for the efficient analysis of multivariate information dynamics in networks._ Journal of Open Source Software, 4(34), 1081. [https://doi.org/10.21105/joss.01081](https://doi.org/10.21105/joss.01081)
 
+For an automatically compiled list of _all _citations, head over to [Google Scholar](https://scholar.google.com/scholar?cites=2460131135293185755&as_sdt=2005&sciodt=0,5&hl=en) or [JOSS](https://app.dimensions.ai/details/publication/pub.1112239788). 
 
-https://app.dimensions.ai/details/publication/pub.1112239788
+### List of publications using IDTxl for data anlaysis: 
+- Novelli et al. (2020). Deriving pairwise transfer entropy from network structure and motifs. _Proc. Royal Soc. A, 476(2236)_, 20190779. [https://doi.org/10.1098/rspa.2019.0779](https://doi.org/10.1098/rspa.2019.0779)
+- Pinzuti et al. (2020). Measuring spectrally-resolved information transfer for sender- and receiver-specific frequencies. _biorXiv preprint. [https://doi.org/10.1101/2020.02.08.939744](https://doi.org/10.1101/2020.02.08.939744)
+- Herzog et al. (2020). Evolving artificial neural networks with feedback. _Neural Networks, 123_, 153-162.
+[https://doi.org/10.1016/j.neunet.2019.12.004](https://doi.org/10.1016/j.neunet.2019.12.004)
+- Harmah et a;. (2020). Measuring the Non-linear Directed Information Flow in Schizophrenia by Multivariate Transfer Entropy. _Front Comp Neurosci, 13_, 85. [https://doi.org/10.3389/fncom.2019.00085](https://doi.org/10.3389/fncom.2019.00085)
+- Warrick & Hamilton (2019). Information theoretic measures of perinatal cardiotocography synchronization. _Math Biosci Eng, 17(3)_, 2179-2192. [https://doi.org/10.3934/mbe.2020116](https://doi.org/10.3934/mbe.2020116.)
+- Novelli et al. (2019). Large-scale directed network inference with multivariate transfer entropy and hierarchical statistical testing. _Network Neuroscience, 3(3)_, 827-847. [https://doi.org/10.1162/netn_a_00092](https://doi.org/10.1162/netn_a_00092)
+ 
 
-
-List of publications using IDTxl: 
-
-- 
-
-
+### List of publications referencing IDTxl:
+- Timme et al. (2020). A Method to Present and Analyze Ensembles of Information Sources. _Entropy, 22(5)_, 580. [https://doi.org/10.3390/e22050580](https://www.mdpi.com/1099-4300/22/5/580) 
+- Candadai & Izquierdo (2020). infotheory: A C++/Python package for multivariate information theoretic analysis. _JOSS, 5(47)_, 1609. [https://doi.org/10.21105/joss.01609](https://doi.org/10.21105/joss.01609)
+- Finn & Lizier (2020). Generalised Measures of Multivariate Information Content. _Entropy, 22(2)_, 216. [https://doi.org/10.3390/e22020216](https://doi.org/10.3390/e22020216)
+- Behrendt et al. (2019). RTransferEntropy — Quantifying information flow between different time series using effective transfer entropy. _SoftwareX, 10_, 100265. [https://doi.org/10.1016/j.softx.2019.100265](https://doi.org/10.1016/j.softx.2019.100265)
