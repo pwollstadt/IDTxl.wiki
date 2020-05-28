@@ -28,7 +28,7 @@ IDTxl provides both CPU- and GPU-accelerated estimators, you have to install the
 
 If you plan on using the CPU estimators, install:
 
-* [JPype1 0.6.2](https://pypi.python.org/pypi/JPype1) (requires `g++`, and `python-dev`)
+* [JPype1 0.6.2] or later (https://pypi.python.org/pypi/JPype1) (requires `g++`, and `python-dev`)
 * java jdk 1.6+ (e.g. openjdk)
 * libffi-dev
 
