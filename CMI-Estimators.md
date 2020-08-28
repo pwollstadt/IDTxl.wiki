@@ -24,6 +24,7 @@ For an updated list of available JIDT estimators and their documentation, enter:
 import idtxl.estimators_jidt
 help(idtxl.estimators_jidt)
 ```
+The Kraskov- and the Gaussian-estimator return estimates in nats. The discrete estimator returns bits.
 
 ## OpenCL Estimators
 
@@ -35,3 +36,5 @@ For an updated list of available OpenCL estimators and their documentation, ente
 import idtxl.estimators_opencl
 help(idtxl.estimators_opencl)
 ```
+
+All results are in nats.
