@@ -55,14 +55,15 @@ A full installation in Anaconda for use with both GPU- and CPU-backends may look
 git clone https://github.com/pwollstadt/IDTxl.git
 conda create --name idtxl python=3 pip matplotlib h5py scipy networkx
 conda activate idtxl
-conda install -c conda-forge jpype1
-conda install -c conda-forge pyopencl
+conda install -c conda-forge jpype1  # required by CPU JIDT estimators
+conda install -c conda-forge pyopencl  # required by GPU OpenCL estimators
+conda install -c anaconda ecos  # required by Tartu PID estimator
 
 cd IDTxl
 pip install -e .
 python demos/demo_bivariate_mi.py
 ```
-
+Not that installation of individual packages is optional if you don't intend to use the respective estimators.
 
 ## Step-by-step installation of Python packages on Ubuntu
 IDTxl has been tested on the following Ubuntu releases:
