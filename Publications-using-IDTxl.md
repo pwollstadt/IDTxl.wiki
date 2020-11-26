@@ -5,6 +5,7 @@ If you want to cite IDTxl in your publication, please use
 For an automatically compiled list of _all _citations, head over to [Google Scholar](https://scholar.google.com/scholar?cites=2460131135293185755&as_sdt=2005&sciodt=0,5&hl=en) or [JOSS](https://app.dimensions.ai/details/publication/pub.1112239788). 
 
 ### List of publications using IDTxl for data anlaysis: 
+- Frontera et al. (2020). Bidirectional control of fear memories by cerebellar neurons projecting to the ventrolateral periaqueductal grey. _Nature Communications_, 11, 5207. [https://doi.org/10.1038/s41467-020-18953-0](https://doi.org/10.1038/s41467-020-18953-0)
 - Sangati & Hofmann (2020). The Role of Co-Representations in Joint Tracking. _ALIFE 2020: The 2020 Conference on Artificial Life_, 526-534. [https://doi.org/10.1162/isal_a_00259](https://doi.org/10.1162/isal_a_00259)
 - García-Medina & Hernández C. (2020). Network Analysis of Multivariate Transfer Entropy of Cryptocurrencies in Times of Turbulence. _Entropy_,  22(7), 760. [https://doi.org/10.3390/e22070760](https://doi.org/10.3390/e22070760)
 - Sych et al. (2020). Mesoscale brain dynamics reorganizes and stabilizes during learning. _bioRxiv_, [https://doi.org/10.1101/2020.07.08.193334](https://doi.org/10.1101/2020.07.08.193334)
@@ -19,6 +20,7 @@ For an automatically compiled list of _all _citations, head over to [Google Scho
  
 
 ### List of publications referencing IDTxl:
+- Keshmiri (2020). Entropy and the Brain: An Overview. _Entropy_, 22(9), 917. [https://doi.org/10.3390/e22090917](https://doi.org/10.3390/e22090917)
 - Timme et al. (2020). A Method to Present and Analyze Ensembles of Information Sources. _Entropy, 22(5)_, 580. [https://doi.org/10.3390/e22050580](https://www.mdpi.com/1099-4300/22/5/580) 
 - Candadai & Izquierdo (2020). infotheory: A C++/Python package for multivariate information theoretic analysis. _JOSS, 5(47)_, 1609. [https://doi.org/10.21105/joss.01609](https://doi.org/10.21105/joss.01609)
 - Finn & Lizier (2020). Generalised Measures of Multivariate Information Content. _Entropy, 22(2)_, 216. [https://doi.org/10.3390/e22020216](https://doi.org/10.3390/e22020216)
