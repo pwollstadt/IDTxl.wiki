@@ -20,7 +20,8 @@ For an automatically compiled list of _all_ citations, head over to [Google Scho
  
 
 ### List of publications referencing IDTxl:
-- Keshmiri (2021). Conditional Entropy: A Potential Digital Marker for Stress. _Entropy_, 23(3), 286; [https://doi.org/10.3390/e23030286](https://doi.org/10.3390/e23030286) 
+- Harre (2021). Information Theory for Agents in Artificial Intelligence, Psychology, and Economics. _Entropy_, 23(3): 310; [https://doi.org/10.3390/e23030310](https://doi.org/10.3390/e23030310)
+- Keshmiri. Conditional Entropy: A Potential Digital Marker for Stress. _Entropy_, 23(3), 286; [https://doi.org/10.3390/e23030286](https://doi.org/10.3390/e23030286) 
 - Keshmiri (2020). Entropy and the Brain: An Overview. _Entropy_, 22(9), 917. [https://doi.org/10.3390/e22090917](https://doi.org/10.3390/e22090917)
 - Timme et al. (2020). A Method to Present and Analyze Ensembles of Information Sources. _Entropy, 22(5)_, 580. [https://doi.org/10.3390/e22050580](https://www.mdpi.com/1099-4300/22/5/580) 
 - Candadai & Izquierdo (2020). infotheory: A C++/Python package for multivariate information theoretic analysis. _JOSS, 5(47)_, 1609. [https://doi.org/10.21105/joss.01609](https://doi.org/10.21105/joss.01609)
