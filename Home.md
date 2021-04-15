@@ -92,6 +92,7 @@ For theoretical run times and some benchmarks, refer to the [Runtimes and Benchm
             * [CMI estimators](CMI-Estimators)
             * [Source and target lags](Source-and-Target-Lags)
             * [Statistical significance tests](Statistical-Significance-Tests)
+            * [Generation of Surrogate Data](Generation-of-Surrogate-Data)
             * [Conditioning on specific variables](Conditioning-on-Specific-Variables)
         3) Run analysis
             * [Single target analysis](Single-Target-analysis)
