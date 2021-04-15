@@ -22,9 +22,9 @@ By default, IDTxl tries to generate surrogates by permuting replications of one 
 
 ## Permutation of samples in time
 
-If the number of replications is not sufficient to generate the desired number of surrogate data, surrogates are created by shuffling samples in time. Surrogate creating through shuffling of samples can also be explicitly requested by the user through setting `permute_in_time` to `True` when calling any network inference algorithm. Surrogates are then created by the function `Data.permute_samples()`.
+If the number of replications is not sufficient to generate the desired number of surrogate data, surrogates are created by shuffling samples in time. Creating surrogates by shuffling samples can also be explicitly requested by the user through setting `permute_in_time` to `True` when calling any network inference algorithm. Surrogate generation happens in the function `Data.permute_samples()`.
 
-Various strategies for permuting samples are implemented and can be defined by setting `perm_type` to any of the following options: 
+Various strategies for permuting samples are implemented and can be defined by setting `'perm_type'` to any of the following options (all options are passed via the `settings` dict when calling network inference algorithms): 
 
 - `'random'`: shuffle samples at random
 - `'circular'`: shifts time series by a random number of samples
