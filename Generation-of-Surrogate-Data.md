@@ -1,6 +1,6 @@
 The `data` provides various strategies for generating surrogate data for permutation testing (see [Statistical significance tests](Statistical-Significance-Tests)). 
 
-To create surrogate data, IDTxl's default behavior is to take one of the variables entering the (conditional) mutual information estimation and randomly permute the replications of one of the variables (section [`Permutation of replications`]() below). If the number of replications is not sufficient to generate a feasible number of surrogates, the fall-back option is to permute the samples of that variable in time (section [`Permutation of samples in time`]() below).
+To create surrogate data, IDTxl's default behavior is to take one of the variables entering the (conditional) mutual information estimation and randomly permute the replications of one of the variables (section [`Permutation of replications`](https://github.com/pwollstadt/IDTxl/wiki/Generation-of-Surrogate-Data#permutation-of-replications) below). If the number of replications is not sufficient to generate a feasible number of surrogates, the fall-back option is to permute the samples of that variable in time (section [`Permutation of samples in time`](https://github.com/pwollstadt/IDTxl/wiki/Generation-of-Surrogate-Data#permutation-of-samples-in-time) below).
 
 
 ## Permutation of replications
