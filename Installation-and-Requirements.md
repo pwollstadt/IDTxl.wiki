@@ -43,6 +43,11 @@ If you want to use the Tartu PID estimator, install:
 If you want to use the Goettingen, shared-exclusion PID estimator, install:
 * PrettyTable
 
+If you want to use the Numba CUDA estimator, an appropriate NVIDIA Driver [see installation guide](https://docs.nvidia.com/datacenter/tesla/tesla-installation-notes/index.html) and NVIDIA CUDA Toolkit [see installation guide](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.htmlCuda driver) for the used NVIDIA graphic card needs to be installed on the system. Then install the following python packages:
+* numba (see [installation guide](https://numba.readthedocs.io/en/stable/user/installing.html)
+* cudatoolkit
+
+
 **Note:** Newer versions of JPype1 will most likely work, they just haven't been tested yet.
 Don't confuse jpype1 (which you'll need for IDTxl) with either jpype, or jpype1-py3. If you installed pyopencl from within an anaconda environment, it may happen that pyopencl doesn't find the OpenCL driver (`pyopencl.cffi_cl.LogicError: clGetPlatformIDs failed: <unknown error -1001>`). In this case, you have to copy the *.icd files from /etc/OpenCL/vendors to [PATH_TO_ANACONDA]/envs/[ENVIRONMENTNAME]/etc/OpenCL/vendors, see [here](https://documen.tician.de/pyopencl/misc.html#using-vendor-supplied-opencl-drivers-linux).
 
@@ -58,6 +63,8 @@ conda activate idtxl
 conda install -c conda-forge jpype1  # required by CPU JIDT estimators
 conda install -c conda-forge pyopencl  # required by GPU OpenCL estimators
 conda install -c anaconda ecos  # required by Tartu PID estimator
+conda install numba # required by NumbaCuda estimators
+conda install cudatoolkit # required by NumbaCuda estimators
 
 cd IDTxl
 pip install -e .
