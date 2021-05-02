@@ -38,3 +38,16 @@ help(idtxl.estimators_opencl)
 ```
 
 All results are in nats.
+
+## Numba CUDA Estimators
+
+* NumbaCudaKraskovCMI
+
+For an updated list of available Numba CUDA estimators and their documentation, enter:
+
+```python
+import idtxl.estimators_numba
+help(idtxl.estimators_numba)
+```
+
+All results are in nats.
