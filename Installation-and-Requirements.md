@@ -43,7 +43,7 @@ If you want to use the Tartu PID estimator, install:
 If you want to use the Goettingen, shared-exclusion PID estimator, install:
 * PrettyTable
 
-If you want to use the Numba CUDA estimator, an appropriate NVIDIA Driver [see installation guide](https://docs.nvidia.com/datacenter/tesla/tesla-installation-notes/index.html) and NVIDIA CUDA Toolkit [see installation guide](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.htmlCuda driver) for the used NVIDIA graphic card needs to be installed on the system. Then install the following python packages:
+If you want to use the Numba CUDA estimator, an appropriate NVIDIA Driver [see installation guide](https://docs.nvidia.com/datacenter/tesla/tesla-installation-notes/index.html) and NVIDIA CUDA Toolkit [see installation guide](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) for the used NVIDIA graphic card needs to be installed on the system. Then install the following python packages:
 * numba (see [installation guide](https://numba.readthedocs.io/en/stable/user/installing.html)
 * cudatoolkit
 
