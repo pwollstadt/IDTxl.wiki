@@ -5,13 +5,16 @@ If you want to cite IDTxl in your publication, please use
 For an automatically compiled list of _all_ citations, head over to [Google Scholar](https://scholar.google.com/scholar?cites=2460131135293185755&as_sdt=2005&sciodt=0,5&hl=en) or [JOSS](https://app.dimensions.ai/details/publication/pub.1112239788). 
 
 ### List of publications using IDTxl for data anlaysis: 
+- Gonzalez et al. (2021). Leading indicators for US house prices: New Evidence and Implications for EU Financial Risk Managers. _European Financial Management, 1--22_. [https://doi.org/10.1111/eufm.12325](https://doi.org/10.1111/eufm.12325)
+- Wollstadt et al. (2021). Quantifying the predictability of visual scanpaths using active information storage. _Entropy, 23(2)_, 167. [https://doi.org/10.3390/e23020167](https://doi.org/10.3390/e23020167)
+- Wiebel-Herboth et al. (2021). Measuring inter-and intra-individual differences in visual scan patterns in a driving simulator experiment using active information storage. _PLoS one, 16(3)_, e0248166. [https://doi.org/10.1371/journal.pone.0248166](https://doi.org/10.1371/journal.pone.0248166)
 - Frontera et al. (2020). Bidirectional control of fear memories by cerebellar neurons projecting to the ventrolateral periaqueductal grey. _Nature Communications_, 11, 5207. [https://doi.org/10.1038/s41467-020-18953-0](https://doi.org/10.1038/s41467-020-18953-0)
 - Sangati & Hofmann (2020). The Role of Co-Representations in Joint Tracking. _ALIFE 2020: The 2020 Conference on Artificial Life_, 526-534. [https://doi.org/10.1162/isal_a_00259](https://doi.org/10.1162/isal_a_00259)
 - García-Medina & Hernández C. (2020). Network Analysis of Multivariate Transfer Entropy of Cryptocurrencies in Times of Turbulence. _Entropy_,  22(7), 760. [https://doi.org/10.3390/e22070760](https://doi.org/10.3390/e22070760)
 - Sych et al. (2020). Mesoscale brain dynamics reorganizes and stabilizes during learning. _bioRxiv_, [https://doi.org/10.1101/2020.07.08.193334](https://doi.org/10.1101/2020.07.08.193334)
 - Novelli & Lizier (2020). Inferring network properties from time series via transfer entropy and mutual information: validation of bivariate versus multivariate approaches. _arXiv:2007.07500 [q-bio.NC]_. [https://arxiv.org/abs/2007.07500](https://arxiv.org/abs/2007.07500)
 - Novelli et al. (2020). Deriving pairwise transfer entropy from network structure and motifs. _Proc. Royal Soc. A, 476(2236)_, 20190779. [https://doi.org/10.1098/rspa.2019.0779](https://doi.org/10.1098/rspa.2019.0779)
-- Pinzuti et al. (2020). Measuring spectrally-resolved information transfer for sender- and receiver-specific frequencies. _biorXiv preprint. [https://doi.org/10.1101/2020.02.08.939744](https://doi.org/10.1101/2020.02.08.939744)
+- Pinzuti et al. (2020). Measuring spectrally-resolved information transfer for sender- and receiver-specific frequencies. _PLoS Comput Biol 16(12)_, e1008526_. [https://doi.org/10.1371/journal.pcbi.1008526](https://doi.org/10.1371/journal.pcbi.1008526)
 - Herzog et al. (2020). Evolving artificial neural networks with feedback. _Neural Networks, 123_, 153-162.
 [https://doi.org/10.1016/j.neunet.2019.12.004](https://doi.org/10.1016/j.neunet.2019.12.004)
 - Harmah et a;. (2020). Measuring the Non-linear Directed Information Flow in Schizophrenia by Multivariate Transfer Entropy. _Front Comp Neurosci, 13_, 85. [https://doi.org/10.3389/fncom.2019.00085](https://doi.org/10.3389/fncom.2019.00085)
