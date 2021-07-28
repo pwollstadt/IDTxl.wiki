@@ -5,7 +5,7 @@ If you want to cite IDTxl in your publication, please use
 For an automatically compiled list of _all_ citations, head over to [Google Scholar](https://scholar.google.com/scholar?cites=2460131135293185755&as_sdt=2005&sciodt=0,5&hl=en) or [JOSS](https://app.dimensions.ai/details/publication/pub.1112239788). 
 
 ### List of publications using IDTxl for data anlaysis: 
-- Gonzalez et al. (2021). Leading indicators for US house prices: New Evidence and Implications for EU Financial Risk Managers. _European Financial Management, 1-22_. [https://doi.org/10.1111/eufm.12325](https://doi.org/10.1111/eufm.12325)
+- Gonzalez et al. (2021). Leading indicators for US house prices: New evidence and implications for EU financial risk managers. _European Financial Management, 1-22_. [https://doi.org/10.1111/eufm.12325](https://doi.org/10.1111/eufm.12325)
 - Wollstadt et al. (2021). Quantifying the predictability of visual scanpaths using active information storage. _Entropy, 23(2)_, 167. [https://doi.org/10.3390/e23020167](https://doi.org/10.3390/e23020167)
 - Wiebel-Herboth et al. (2021). Measuring inter-and intra-individual differences in visual scan patterns in a driving simulator experiment using active information storage. _PLoS one, 16(3)_, e0248166. [https://doi.org/10.1371/journal.pone.0248166](https://doi.org/10.1371/journal.pone.0248166)
 - Frontera et al. (2020). Bidirectional control of fear memories by cerebellar neurons projecting to the ventrolateral periaqueductal grey. _Nature Communications_, 11, 5207. [https://doi.org/10.1038/s41467-020-18953-0](https://doi.org/10.1038/s41467-020-18953-0)
