@@ -4,7 +4,12 @@ If you want to cite IDTxl in your publication, please use
 
 For an automatically compiled list of _all_ citations, head over to [Google Scholar](https://scholar.google.com/scholar?cites=2460131135293185755&as_sdt=2005&sciodt=0,5&hl=en) or [JOSS](https://app.dimensions.ai/details/publication/pub.1112239788). 
 
-### List of publications using IDTxl for data anlaysis: 
+### List of publications using IDTxl for data analysis: 
+- Fakhar et al. (2021). Systematic Perturbation of an Artificial Neural Network: A Step Towards Quantifying Causal Contributions in The Brain. _bioRXiv_ [https://doi.org/10.1101/2021.11.04.467251](https://doi.org/10.1101/2021.11.04.467251)
+- Varley et al. (2021). Information dynamics in neuronal networks of macaque cerebral cortex reflect cognitive state and behavior. _bioRXiv_ [https://doi.org/10.1101/2021.09.05.458983](https://doi.org/10.1101/2021.09.05.458983)
+- Wollstadt et al. (2021). Interaction-Aware Sensitivity Analysis for Aerodynamic Optimization Results using Information Theory. _arXiv:2112.05609 [cs.IT]_ [https://arxiv.org/abs/2112.05609](https://arxiv.org/abs/2112.05609)
+- Wismüller et al. (2021). Large-scale nonlinear Granger causality for inferring directed dependence from short multivariate time-series data. _Scientific Reports 11, 7817_. [https://doi.org/10.1038/s41598-021-87316-6](https://doi.org/10.1038/s41598-021-87316-6)
+- Wollstadt et al. (2021). A Rigorous Information-Theoretic Definition of Redundancy and Relevancy in Feature Selection Based on (Partial) Information Decomposition. _arXiv:2105.04187 [cs.IT]_. [https://arxiv.org/abs/2105.04187](https://arxiv.org/abs/2105.04187)
 - Gonzalez et al. (2021). Leading indicators for US house prices: New evidence and implications for EU financial risk managers. _European Financial Management, 1-22_. [https://doi.org/10.1111/eufm.12325](https://doi.org/10.1111/eufm.12325)
 - Wollstadt et al. (2021). Quantifying the predictability of visual scanpaths using active information storage. _Entropy, 23(2)_, 167. [https://doi.org/10.3390/e23020167](https://doi.org/10.3390/e23020167)
 - Wiebel-Herboth et al. (2021). Measuring inter-and intra-individual differences in visual scan patterns in a driving simulator experiment using active information storage. _PLoS one, 16(3)_, e0248166. [https://doi.org/10.1371/journal.pone.0248166](https://doi.org/10.1371/journal.pone.0248166)
