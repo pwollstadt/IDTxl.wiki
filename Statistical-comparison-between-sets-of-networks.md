@@ -1,5 +1,3 @@
-# Statistical comparison between sets of networks
-
 IDTxl implements functionality to statistically test two sets of inferred
 networks against each other (`NetworkComparison()` class). All tests use
 permutation statistics and are thus non-parametric. IDTxl provides a dedicated
