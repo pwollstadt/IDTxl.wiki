@@ -1,10 +1,10 @@
 IDTxl implements functionality to statistically test two sets of inferred
 networks against each other (`NetworkComparison()` class). All tests use
 permutation statistics and are thus non-parametric. IDTxl provides a dedicated
-plotting function to visualize results (`plot_network_comparison()`, see the
-corresponding [tutorial]()).
+plotting function to visualize results (`plot_network_comparison()`, see also the
+corresponding [tutorial](https://github.com/pwollstadt/IDTxl/wiki/Plotting-of-network-comparison-results)).
 
-There is also the possibility to [compare individual links within a single network]().
+There is also the possibility to [compare individual links within a single network](https://github.com/pwollstadt/IDTxl/wiki/Statistical-comparison-between-individual-links-within-the-same-network).
 For a detailed description of the results returned by network comparison, have a
 look at the tutorial on the [`ResultsNetworkComparison()` class](https://github.com/pwollstadt/IDTxl/wiki/The-Results-Class#resultsnetworkcomparison).
 
