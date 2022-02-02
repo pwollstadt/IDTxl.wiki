@@ -103,6 +103,10 @@ For theoretical run times and some benchmarks, refer to the [Runtimes and Benchm
         4) Plot and export inferred network
             * [Plot inferred networks](Visualise-Network)
             * Export results as [networkx graph object](Export-networkx-Graph) or as input to [Brain Net Viewer](Export-Brain-Net-Viewer)
+        5) Statistical comparison of inferred networks
+            * [Compare (sets of) inferred networks](Statistical-comparison-between-sets-of-networks)
+            * [Compare individual links within the same network](Statistical-comparison-between-individual-links-within-the-same-network)
+            * [Visualization of comparison results](Plotting-of-network-comparison-results)
 
 * Algorithms for node dynamics
     * Demo scripts
