@@ -8,6 +8,10 @@ There is also the possibility to [compare individual links within a single netwo
 For a detailed description of the results returned by network comparison, have a
 look at the tutorial on the [`ResultsNetworkComparison()` class](https://github.com/pwollstadt/IDTxl/wiki/The-Results-Class#resultsnetworkcomparison).
 
+Note that there is also the possibility to test sets of TE estimates generated in IDTxl against each other using tools outside of the toolbox (for example, for comparison of more than two sets). In this case, make sure that all parameters that potentially affect estimation bias are constant across estimates (subjects, conditions, etc.). Such parameters are number of samples, number of replications, and size of the conditioning set. See our [demo script]() for an example on how to set this up. 
+
+Below we describe how to do statistical comparisons when the individual data that can be permuted do not allow for TE estimation in isolation, for example, a single trial from a neuroscience experiment. 
+
 ## Introduction
 
 There are four possible types of comparisons implemented. For illustration, we
