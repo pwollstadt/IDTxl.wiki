@@ -18,9 +18,9 @@ python -m pip install idtxl(???)
 
 For more details read the [Installation and Requirements](Installation-and-Requirements) page.
 
-## Citation 
+## Citation
 
-If you want to cite IDTxl in your publication, please use 
+If you want to cite IDTxl in your publication, please use
 > P. Wollstadt, J. T. Lizier, R. Vicente, C. Finn, M. Martinez-Zarzuela, P. Mediano, L. Novelli, M. Wibral (2019). _IDTxl: The Information Dynamics Toolkit xl: a Python package for the efficient analysis of multivariate information dynamics in networks._ Journal of Open Source Software, 4(34), 1081. [https://doi.org/10.21105/joss.01081](https://doi.org/10.21105/joss.01081)
 
 Also have a look at a list of [Publications using IDTxl](Publications-using-IDTxl).
@@ -111,7 +111,9 @@ For theoretical run times and some benchmarks, refer to the [Runtimes and Benchm
 * Algorithms for node dynamics
     * Demo scripts
         * [Active Information Storage](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_active_information_storage.py)
-        * [Partial Information Decomposition](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_partial_information_decomposition.py)
+        * [Bivariate partial Information Decomposition (BROJA estimator)](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_bivariate_pid.py)
+        * [Multivariate partial Information Decomposition (SxPID estimator)](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_multivariate_pid.py)
+        * [History-dependence estimator](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_hd_estimator.py)
     * Details: Active Information Storage
         1) Import data
             * [The Data class](The-Data-Class)
@@ -133,6 +135,11 @@ For theoretical run times and some benchmarks, refer to the [Runtimes and Benchm
             * [Single target analysis](Single-Target-analysis-(PID))
             * [Whole network analysis](Whole-Network-Analysis-(PID))
             * [The Results Class](The-Results-Class#resultspartialinformationdecomposition)
+    * Details: History-dependence estimator for neural spiking data
+        1) Import data
+            * [The Spiketime Data class](The-Spiketime-Data-Class)
+        2) Define analysis settings
+        3) Run analysis
 
 * Core estimators
     * [General usage](Usage-of-core-estimators)
