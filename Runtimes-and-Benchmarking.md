@@ -43,6 +43,9 @@ all targets can be analyzed in parallel.
 http://lizier.me/joseph/conferences/201807-CNS2018-ITW/#novelliwollstadt
 -->
 
+## Practical recommendations on using GPUs versus CPUs
+The abovementioned theoretical scaling of the GPU algorithm with _O(N<sup>2</sup>)_ versus the scaling on CPU with _O(N log N)_ has implications for real world datasets. As a rule of thumb datasets with low N, up to approximately N=10.000 samples, and with the requirement to run a large number of statistical surrogate datasets, like S= 1000 (e.g. for better multiple comparison correction, because there are many nodes on the network) fare a lot better on GPUs. For datasets with around 100.000 samples and S=200 to S=300 surrogate computations it is typically a draw between CPU and GPU. If you have millions of samples (which is a nice thing to have :-)) the CPU will most likely outperform GPUs at present.
+
 <!-- ## Benchmarking on different Hardware
 
 This section is just a stub. It will contain information on tested hardware and benchmarking results.

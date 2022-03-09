@@ -18,6 +18,13 @@ python -m pip install idtxl(???)
 
 For more details read the [Installation and Requirements](Installation-and-Requirements) page.
 
+## Citation
+
+If you want to cite IDTxl in your publication, please use
+> P. Wollstadt, J. T. Lizier, R. Vicente, C. Finn, M. Martinez-Zarzuela, P. Mediano, L. Novelli, M. Wibral (2019). _IDTxl: The Information Dynamics Toolkit xl: a Python package for the efficient analysis of multivariate information dynamics in networks._ Journal of Open Source Software, 4(34), 1081. [https://doi.org/10.21105/joss.01081](https://doi.org/10.21105/joss.01081)
+
+Also have a look at a list of [Publications using IDTxl](Publications-using-IDTxl).
+
 ## Your first Information Network Inference with IDTxl
 
 You can test your installation of IDTxl and run your first Information Network Inference on a small simulated dataset.
@@ -85,6 +92,7 @@ For theoretical run times and some benchmarks, refer to the [Runtimes and Benchm
             * [CMI estimators](CMI-Estimators)
             * [Source and target lags](Source-and-Target-Lags)
             * [Statistical significance tests](Statistical-Significance-Tests)
+            * [Strategies for Generating Surrogate Data](Generation-of-Surrogate-Data)
             * [Conditioning on specific variables](Conditioning-on-Specific-Variables)
         3) Run analysis
             * [Single target analysis](Single-Target-analysis)
@@ -95,11 +103,17 @@ For theoretical run times and some benchmarks, refer to the [Runtimes and Benchm
         4) Plot and export inferred network
             * [Plot inferred networks](Visualise-Network)
             * Export results as [networkx graph object](Export-networkx-Graph) or as input to [Brain Net Viewer](Export-Brain-Net-Viewer)
+        5) Statistical comparison of inferred networks
+            * [Compare (sets of) inferred networks](Statistical-comparison-between-sets-of-networks)
+            * [Compare individual links within the same network](Statistical-comparison-between-individual-links-within-the-same-network)
+            * [Visualization of comparison results](Plotting-of-network-comparison-results)
 
 * Algorithms for node dynamics
     * Demo scripts
         * [Active Information Storage](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_active_information_storage.py)
-        * [Partial Information Decomposition](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_partial_information_decomposition.py)
+        * [Bivariate partial Information Decomposition (BROJA estimator)](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_bivariate_pid.py)
+        * [Multivariate partial Information Decomposition (SxPID estimator)](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_multivariate_pid.py)
+        * [History-dependence estimator](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_hd_estimator.py)
     * Details: Active Information Storage
         1) Import data
             * [The Data class](The-Data-Class)
@@ -121,6 +135,11 @@ For theoretical run times and some benchmarks, refer to the [Runtimes and Benchm
             * [Single target analysis](Single-Target-analysis-(PID))
             * [Whole network analysis](Whole-Network-Analysis-(PID))
             * [The Results Class](The-Results-Class#resultspartialinformationdecomposition)
+    * Details: History-dependence estimator for neural spiking data
+        1) Import data
+            * [The Spiketime Data class](The-Spiketime-Data-Class)
+        2) Define analysis settings
+        3) Run analysis
 
 * Core estimators
     * [General usage](Usage-of-core-estimators)
