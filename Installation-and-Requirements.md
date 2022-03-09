@@ -28,7 +28,7 @@ IDTxl provides both CPU- and GPU-accelerated estimators, you have to install the
 
 If you plan on using the CPU estimators, install:
 
-* [JPype1 0.6.2](https://pypi.python.org/pypi/JPype1) (requires `g++`, and `python-dev`)
+* [JPype1 0.7+](https://pypi.python.org/pypi/JPype1) (requires `g++`, and `python-dev`)
 * java jdk 1.6+ (e.g. openjdk)
 * libffi-dev
 
@@ -43,8 +43,7 @@ If you want to use the Tartu PID estimator, install:
 If you want to use the Goettingen, shared-exclusion PID estimator, install:
 * PrettyTable
 
-**Note:** Newer versions of JPype1 will most likely work, they just haven't been tested yet.
-Don't confuse jpype1 (which you'll need for IDTxl) with either jpype, or jpype1-py3. If you installed pyopencl from within an anaconda environment, it may happen that pyopencl doesn't find the OpenCL driver (`pyopencl.cffi_cl.LogicError: clGetPlatformIDs failed: <unknown error -1001>`). In this case, you have to copy the *.icd files from /etc/OpenCL/vendors to [PATH_TO_ANACONDA]/envs/[ENVIRONMENTNAME]/etc/OpenCL/vendors, see [here](https://documen.tician.de/pyopencl/misc.html#using-vendor-supplied-opencl-drivers-linux).
+**Note:** Don't confuse jpype1 (which you'll need for IDTxl) with either jpype, or jpype1-py3. If you installed pyopencl from within an anaconda environment, it may happen that pyopencl doesn't find the OpenCL driver (`pyopencl.cffi_cl.LogicError: clGetPlatformIDs failed: <unknown error -1001>`). In this case, you have to copy the *.icd files from /etc/OpenCL/vendors to [PATH_TO_ANACONDA]/envs/[ENVIRONMENTNAME]/etc/OpenCL/vendors, see [here](https://documen.tician.de/pyopencl/misc.html#using-vendor-supplied-opencl-drivers-linux).
 
 ## Anaconda installation
 
