@@ -79,81 +79,86 @@ For theoretical run times and some benchmarks, refer to the [Runtimes and Benchm
 
 ## Tutorials
 
-* Algorithms for network inference
-    * Demo scripts
-        * [Multivariate Transfer Entropy / Granger causality](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_multivariate_te.py)
-        * [Bivariate TE / Granger causality](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_bivariate_te.py)
-        * [Multivariate mutual information](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_multivariate_mi.py)
-        * [Bivariate mutual information](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_bivariate_mi.py)
-    * Details
-        1) Import data
-            * [The Data Class](The-Data-Class)
-        2) Define analysis settings
-            * [CMI estimators](CMI-Estimators)
-            * [Source and target lags](Source-and-Target-Lags)
-            * [Statistical significance tests](Statistical-Significance-Tests)
-            * [Strategies for Generating Surrogate Data](Generation-of-Surrogate-Data)
-            * [Conditioning on specific variables](Conditioning-on-Specific-Variables)
-        3) Run analysis
-            * [Single target analysis](Single-Target-analysis)
-            * [Whole network analysis](Whole-Network-Analysis)
-            * [Parallel analysis on a computing cluster using PBS](Parallel-Analysis-Using-PBS-Job-Scheduler)
-            * [Combine single target results](Combine-Single-Target-Results)
-            * [The Results class](The-Results-Class#resultsnetworkinference)
-        4) Plot and export inferred network
-            * [Plot inferred networks](Visualise-Network)
-            * Export results as [networkx graph object](Export-networkx-Graph) or as input to [Brain Net Viewer](Export-Brain-Net-Viewer)
-        5) Statistical comparison of inferred networks
-            * [Compare (sets of) inferred networks](Statistical-comparison-between-sets-of-networks)
-            * [Compare individual links within the same network](Statistical-comparison-between-individual-links-within-the-same-network)
-            * [Visualization of comparison results](Plotting-of-network-comparison-results)
+### Algorithms for network inference
+  * Demo scripts
+      * [Multivariate Transfer Entropy / Granger causality](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_multivariate_te.py)
+      * [Bivariate TE / Granger causality](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_bivariate_te.py)
+      * [Multivariate mutual information](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_multivariate_mi.py)
+      * [Bivariate mutual information](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_bivariate_mi.py)
+  * Details
+      1) Import data
+          * [The Data Class](The-Data-Class)
+      2) Define analysis settings
+          * [CMI estimators](CMI-Estimators)
+          * [Source and target lags](Source-and-Target-Lags)
+          * [Statistical significance tests](Statistical-Significance-Tests)
+          * [Strategies for Generating Surrogate Data](Generation-of-Surrogate-Data)
+          * [Conditioning on specific variables](Conditioning-on-Specific-Variables)
+      3) Run analysis
+          * [Single target analysis](Single-Target-analysis)
+          * [Whole network analysis](Whole-Network-Analysis)
+          * [Parallel analysis on a computing cluster using PBS](Parallel-Analysis-Using-PBS-Job-Scheduler)
+          * [Combine single target results](Combine-Single-Target-Results)
+          * [The Results class](The-Results-Class#resultsnetworkinference)
+      4) Plot and export inferred network
+          * [Plot inferred networks](Visualise-Network)
+          * Export results as [networkx graph object](Export-networkx-Graph) or as input to [Brain Net Viewer](Export-Brain-Net-Viewer)
+      5) Statistical comparison of inferred networks
+          * [Compare (sets of) inferred networks](Statistical-comparison-between-sets-of-networks)
+          * [Compare individual links within the same network](Statistical-comparison-between-individual-links-within-the-same-network)
+          * [Visualization of comparison results](Plotting-of-network-comparison-results)
 
-* Algorithms for node dynamics
-    * Demo scripts
-        * [Active Information Storage](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_active_information_storage.py)
-        * [Bivariate partial Information Decomposition (BROJA estimator)](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_bivariate_pid.py)
-        * [Multivariate partial Information Decomposition (SxPID estimator)](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_multivariate_pid.py)
-        * [History-dependence estimator](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_hd_estimator.py)
-    * Details: Active Information Storage
-        1) Import data
-            * [The Data class](The-Data-Class)
-        2) Define analysis settings
-            * [CMI estimators](CMI-Estimators)
-            * [Maximum lag](Maximum-Lag)
-            * [Statistical significance tests](Statistical-Significance-Tests)
-        3) Run analysis
-            * [Single process analysis](Single-Process-analysis)
-            * [Whole network analysis](Whole-Network-Analysis-(AIS))
-            * [The Results Class](The-Results-Class#resultssingleprocessanalysis)
-    * Details: Partial Information Decomposition
-        1) Import data
-            * [The Data class](The-Data-Class)
-        2) Define analysis settings
-            * [Lags](Lags-PID)
-            * [PID estimators](PID-Estimators)
-        3) Run analysis
-            * [Single target analysis](Single-Target-analysis-(PID))
-            * [Whole network analysis](Whole-Network-Analysis-(PID))
-            * [The Results Class](The-Results-Class#resultspartialinformationdecomposition)
-    * Details: History-dependence estimator for neural spiking data
-        1) Import data
-            * [The Spiketime Data class](The-Spiketime-Data-Class)
-        2) Define analysis settings
-        3) Run analysis
+### Algorithms for node dynamics
 
-* Core estimators
-    * [General usage](Usage-of-core-estimators)
+  * Demo scripts
+      * [Active Information Storage](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_active_information_storage.py)
+      * [Bivariate partial Information decomposition (BROJA estimator)](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_bivariate_pid.py)
+      * [Multivariate partial Information decomposition (SxPID estimator)](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_multivariate_pid.py)
+      * [History-dependence estimator](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_hd_estimator.py)
+  * Details: Active Information Storage
+      1) Import data
+          * [The Data class](The-Data-Class)
+      2) Define analysis settings
+          * [CMI estimators](CMI-Estimators)
+          * [Maximum lag](Maximum-Lag)
+          * [Statistical significance tests](Statistical-Significance-Tests)
+      3) Run analysis
+          * [Single process analysis](Single-Process-analysis)
+          * [Whole network analysis](Whole-Network-Analysis-(AIS))
+          * [The Results Class](The-Results-Class#resultssingleprocessanalysis)
+  * Details: Partial Information Decomposition
+      1) Import data
+          * [The Data class](The-Data-Class)
+      2) Define analysis settings
+          * [Lags](Lags-PID)
+          * [PID estimators](PID-Estimators)
+      3) Run analysis
+          * [Single target analysis](Single-Target-analysis-(PID))
+          * [Whole network analysis](Whole-Network-Analysis-(PID))
+          * [The Results Class](The-Results-Class#resultspartialinformationdecomposition)
+  * Details: History-dependence estimator for neural spiking data
+      1) Import data
+          * [The Spiketime Data class](The-Spiketime-Data-Class)
+      2) Define analysis settings
+      3) Run analysis
 
-* Input/Output
-    * [MATLAB importer](Matlab-Importer)
-    * [FieldTrip importer](FieldTrip-Importer)
-    * [Export networkx graph object](Export-networkx-graph)
-    * [Export to BrainNet viewer](Export-Brain-Net-Viewer)
-    * [Visualise inferred networks](Visualise-Network)
-    * [Generate Synthetic Test Data](Synthetic-Test-Data)
-        * MuTE network
-        * Coupled Autoregressive processes
-        * Coupled Logistic maps
+### Core estimators
+
+IDTxl's core estimators (for mutual information, partial information decomposition, etc.) may be accessed directly, i.e., independently of the network inference algorithms:
+
+  * [General usage](Usage-of-core-estimators)
+
+### Input/Output
+
+  * [MATLAB importer](Matlab-Importer)
+  * [FieldTrip importer](FieldTrip-Importer)
+  * [Export networkx graph object](Export-networkx-graph)
+  * [Export to BrainNet viewer](Export-Brain-Net-Viewer)
+  * [Visualise inferred networks](Visualise-Network)
+  * [Generate Synthetic Test Data](Synthetic-Test-Data)
+      * MuTE network
+      * Coupled Autoregressive processes
+      * Coupled Logistic maps
 
 ## Documentation
 
