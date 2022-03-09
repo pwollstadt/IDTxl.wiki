@@ -55,7 +55,7 @@ plot_network(results=results, weights='max_te_lag', fdr=False)
 plt.show()
 ```
 
-In order to run a meaningful analysis on your dataset, make sure you understand the key theoretical concepts underlying IDTxl algorithms.
+In order to run a meaningful analysis on your dataset, make sure you understand the key theoretical concepts underlying IDTxl algorithms. To learn more about the data class, analysis settings, and the output format, have a look at the [Tutorials Section](Home#tutorials) as well as the full [Documentation](http://pwollstadt.github.io/IDTxl/).
 
 ## Theoretical background
 
