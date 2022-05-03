@@ -20,7 +20,7 @@ We recommend the [installation in a conda environment](https://github.com/pwolls
 * numpy
 * scipy
 * cffi
-* h5py (requires [libhdf5-dev](http://packages.ubuntu.com/trusty/libhdf5-dev))
+* h5py
 
 IDTxl provides both CPU- and GPU-accelerated estimators, you have to install the requirements for at least one of the two setups. If you plan on using the GPU estimators, install:
 
