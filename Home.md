@@ -136,11 +136,12 @@ For theoretical run times and some benchmarks, refer to the [Runtimes and Benchm
           * [Single target analysis](Single-Target-analysis-(PID))
           * [Whole network analysis](Whole-Network-Analysis-(PID))
           * [The Results Class](The-Results-Class#resultspartialinformationdecomposition)
-  * Details: History-dependence estimator for neural spiking data
-      1) Import data
+  * Details: History-dependence estimator (HDE) for neural spiking data
+      1) [Installation](Installation-of-history-dependence-(HDE)-estimator)
+      2) Import data
           * [The Spiketime Data class](The-Spiketime-Data-Class)
-      2) Define analysis settings
-      3) Run analysis
+      3) Define analysis settings
+      4) Run analysis
 
 ### Core estimators
 
