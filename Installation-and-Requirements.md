@@ -43,9 +43,10 @@ If you want to use the Tartu PID estimator, install:
 If you want to use the Goettingen, shared-exclusion PID estimator, install:
 * PrettyTable
 
-If you want to use the Rudelt estimator for spike timing data, install:
+If you want to use the Rudelt history-dependence estimator (HDE) for spike timing data, install:
 * mpmath
 * cython
+* and run the setup script as described in the [installation instructions](Installation-of-history-dependence-(HDE)-estimator)
 
 If you want to use the Numba CUDA estimator, an appropriate NVIDIA Driver [see installation guide](https://docs.nvidia.com/datacenter/tesla/tesla-installation-notes/index.html) and NVIDIA CUDA Toolkit [see installation guide](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) for the used NVIDIA graphic card needs to be installed on the system. (WARNING: numba 0.52 does not support cuda 11.1 or higher!) Then install the following python packages:
 * numba (see [installation guide](https://numba.readthedocs.io/en/stable/user/installing.html))
