@@ -17,8 +17,7 @@ If it shows:
 
 ```
 Error importing Cython fast embedding module. 
-Please try the following command in a linux 
-in the IDTxl/idtxl folder: 
+Please try the following command in the IDTxl/idtxl folder: 
 
 >> python3 setup_hde_fast_embedding.py build_ext --inplace
 ```
