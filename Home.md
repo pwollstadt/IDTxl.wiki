@@ -85,6 +85,7 @@ For theoretical run times and some benchmarks, refer to the [Runtimes and Benchm
       * [Bivariate TE / Granger causality](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_bivariate_te.py)
       * [Multivariate mutual information](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_multivariate_mi.py)
       * [Bivariate mutual information](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_bivariate_mi.py)
+      * [MPI-supported (C)MI-estimation](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_multivariate_te_mpi.py) with [SLURM script](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_multivariate_te_mpi_slurm.sh)
   * Details
       1) Import data
           * [The Data Class](The-Data-Class)
@@ -98,6 +99,7 @@ For theoretical run times and some benchmarks, refer to the [Runtimes and Benchm
           * [Single target analysis](Single-Target-analysis)
           * [Whole network analysis](Whole-Network-Analysis)
           * [Parallel analysis on a computing cluster using PBS](Parallel-Analysis-Using-PBS-Job-Scheduler)
+          * [Parallel analysis using MPI](https://github.com/pwollstadt/IDTxl/wiki/MPI-Parallelization)
           * [Combine single target results](Combine-Single-Target-Results)
           * [The Results class](The-Results-Class#resultsnetworkinference)
       4) Plot and export inferred network
