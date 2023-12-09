@@ -26,6 +26,23 @@ help(idtxl.estimators_jidt)
 ```
 The Kraskov- and the Gaussian-estimator return estimates in nats. The discrete estimator returns bits.
 
+## Python Estimators
+
+As of version 1.5 12/2023, the following estimator written purely in Python is available:
+
+* PythonKraskovCMI (for non-linear continuous data)
+
+For an updated list of available Python estimators and their documentation, enter:
+
+```python
+import idtxl.estimators_python
+help(idtxl.estimators_python)
+```
+
+The user can select between different backends for the k-nearest-neighbor search. Currently implemented are `KDTree` (both from `scipy` and `sklearn`) and `BallTree` (`sklearn).
+
+The Kraskov-estimator return estimates in nats.
+
 ## OpenCL Estimators
 
 * OpenCLKraskovCMI
