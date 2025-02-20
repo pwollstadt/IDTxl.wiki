@@ -112,6 +112,8 @@ For theoretical run times and some benchmarks, refer to the [Runtimes and Benchm
 
 ### Algorithms for node dynamics
 
+> Note: If you intend to use the $I^\text{sx}$ (SxPID) Partial Information Decomposition estimator for larger datasets, beware that there is a significantly faster implementation available at [https://github.com/Abzinger/SxPID](https://github.com/Abzinger/SxPID). We are currently in the process of incorporating this improved implementation into IDTxl.
+
   * Demo scripts
       * [Active Information Storage](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_active_information_storage.py)
       * [Bivariate partial Information decomposition (BROJA estimator)](https://github.com/pwollstadt/IDTxl/blob/master/demos/demo_bivariate_pid.py)
